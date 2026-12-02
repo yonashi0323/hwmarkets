@@ -1,8 +1,22 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T05:49:00+09:00",
+  "updatedAt": "2026-12-03T07:06:04+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-01-aws-trainium3sr-inference-preview",
+      "date": "2026-12-01",
+      "title": "AWS、AI推論向け「Trainium3SR」の限定プレビューを開始",
+      "summary": "Amazonは12月1日、AI推論向けの「Trainium3SR」を発表し、限定プレビューを始めました。既存のTrainium3が入力を処理し、新しいSRAM搭載チップが回答の生成を担当します。Amazonによると、自社のコード開発向けモデル「Ergo」は、この構成で出力が最大毎秒2,200トークンに達しました。",
+      "category": "半導体・インフラ",
+      "sourceName": "Amazon公式発表",
+      "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "marketNote": "数値はAmazonが公表したErgoでの測定結果で、ほかのモデルや競合製品との性能差を示すものではありません。AWSは今後、Amazon Bedrockで対応モデルを増やす方針です。",
+      "tickers": [
+        "AMZN"
+      ],
+      "verifiedAt": "2026-12-03T07:06:04+09:00"
+    },
     {
       "id": "2026-11-26-nvidia-halts-server-shipments-southeast-asia",
       "date": "2026-11-26",
