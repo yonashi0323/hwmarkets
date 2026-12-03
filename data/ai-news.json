@@ -1,8 +1,29 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T07:06:04+09:00",
+  "updatedAt": "2026-12-04T07:05:16+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-01-aws-ec2-p7-vera-rubin-general-availability",
+      "date": "2026-12-01",
+      "title": "AWS、NVIDIA Vera Rubin搭載のEC2「P7」を米国で一般提供",
+      "summary": "AWSは12月1日、NVIDIAのRubin GPUを搭載した2種類のEC2サービスを一般提供しました。72基を接続するP7-VeraRubin UltraServersは米国東部の北バージニア、8基を備えるP7-Rubinインスタンスは米国西部のオレゴンで、いずれも機械学習向けの予約枠を通じて利用できます。",
+      "category": "半導体・インフラ",
+      "sourceName": "AWS公式発表",
+      "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "relatedSources": [
+        {
+          "name": "NVIDIA公式発表",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        }
+      ],
+      "marketNote": "AWSによると、UltraServerは前世代のP6e-GB300と比べ、GPUの演算性能が2.3倍、GPUメモリー帯域幅が2.4倍です。AWSが示した構成上の比較で、実際の処理時間や利用料金の差を示すものではありません。",
+      "tickers": [
+        "AMZN",
+        "NVDA"
+      ],
+      "verifiedAt": "2026-12-04T07:05:16+09:00"
+    },
     {
       "id": "2026-12-01-aws-trainium3sr-inference-preview",
       "date": "2026-12-01",
