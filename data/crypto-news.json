@@ -5,8 +5,8 @@
     {
       "id": "2026-11-25-bitcoin-etf-record-monthly-outflows",
       "date": "2026-11-25",
-      "title": "米ビットコイン現物ETF、11月の資金流出が上場来最大ペース ビットコインは2022年6月以来の大幅な月間下落に",
-      "summary": "ブルームバーグの集計によると、米国上場のビットコイン現物ETFからは11月23日までに差し引き47億1,000万ドルが流出し、2024年1月の上場以来で最悪の月になる見通しです。最大のブラックロック「iシェアーズ・ビットコイン・トラスト」は11月に約40億ドルの解約がありました。ビットコインは11月に約23%下落し、2022年6月以来の大幅な月間下落となるペースです。CoinDeskはFarside Investorsのデータとして、24日も2億3,140万ドルの流出で6営業日連続となり、11月の流出額は約49億4,000万ドルになったと伝えています。",
+      "title": "米ビットコイン現物ETF、11月は約62億ドルの純流出　Farside集計で月間最大",
+      "summary": "Farside Investorsの日次データを集計すると、米国のビットコイン現物ETFは11月に約62億ドルの純流出となりました。20営業日のうち18日で流出が流入を上回り、月末の11月30日だけで4億2,350万ドルが純流出しました。CF Benchmarksは12月2日、Farsideの記録で月間最大だったと報告しました。",
       "category": "市場・取引所",
       "sourceName": "ブルームバーグ（The Straits Times掲載）",
       "sourceUrl": "https://www.straitstimes.com/business/bitcoin-funds-head-for-worst-month-as-outflows-near-us5-billion",
@@ -14,6 +14,14 @@
         {
           "name": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/11/25/ether-defi-fall-twice-as-hard-as-bitcoin-as-equities-selloff-resumes"
+        },
+        {
+          "name": "Farside Investors（日次データ）",
+          "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+        },
+        {
+          "name": "CF Benchmarks（11月の月次分析）",
+          "url": "https://www.cfbenchmarks.com/blog/every-index-falls-together-in-november"
         }
       ],
       "marketNote": "ビットコインは25日のシンガポール時間午後1時時点で約5万9,200ドルでした。ブルームバーグは、NVIDIAのフアン氏CEO復帰を受けた23日の反発分をすでに失ったとし、ハッキング被害、利上げ観測、中間選挙後の規制強化懸念を逆風に挙げています。Glassnodeは米国の需要不足を指摘しています。CoinDeskによると、24日の流出のうちブラックロックのIBITが1億7,530万ドルを占めました。",
@@ -21,7 +29,13 @@
         "BTC",
         "IBIT"
       ],
-      "verifiedAt": "2026-11-26T07:22:00+09:00"
+      "verifiedAt": "2026-11-26T07:22:00+09:00",
+      "history": [
+        {
+          "at": "2026-12-04T07:05:16+09:00",
+          "note": "11月の月間集計を反映。11月24日までの約49億4,000万ドルという途中集計から、月間の純流出約62億ドルに更新しました。Farside InvestorsとCF Benchmarksを出典に追加しました。"
+        }
+      ]
     },
     {
       "id": "2026-11-25-sbi-smfg-solana-global-launch",
@@ -694,5 +708,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-11-27T05:49:00+09:00"
+  "updatedAt": "2026-12-04T07:05:16+09:00"
 }
