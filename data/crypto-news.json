@@ -3,6 +3,30 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-03-bittensor-runtime-498-gamma",
+      "date": "2026-12-03",
+      "title": "Bittensor、メインネットを更新　AIサービス用クレジット「Gamma」の送金とEVM連携に対応",
+      "summary": "分散型AIネットワークのBittensorは12月3日、メインネットのブロック9,638,795でRuntime 498を適用しました。AIなどのサービス利用に使うクレジット「Gamma」を、資産を管理するウォレット間で送れるようになり、Bittensor上のEVM対応スマートコントラクトからも扱えるようになりました。",
+      "category": "プロトコル・技術",
+      "sourceName": "Rao Foundation公式リリース",
+      "sourceUrl": "https://github.com/RaoFoundation/subtensor/releases/tag/v498",
+      "relatedSources": [
+        {
+          "name": "Bittensor.ai（メインネットの適用記録）",
+          "url": "https://bittensor.ai/explorer/runtime/498"
+        },
+        {
+          "name": "Bittensor.ai（確定済みの更新トランザクション）",
+          "url": "https://bittensor.ai/explorer/extrinsic/9638795-3"
+        }
+      ],
+      "marketNote": "ウォレット間で利用枠を移せるようになり、サービスへの支払いをアプリに組み込む選択肢が広がります。アップデート自体は利用量の増加やTAOの価格への影響を示すものではありません。",
+      "tickers": [
+        "TAO"
+      ],
+      "verifiedAt": "2026-12-05T07:02:07+09:00"
+    },
+    {
       "id": "2026-11-25-bitcoin-etf-record-monthly-outflows",
       "date": "2026-11-25",
       "title": "米ビットコイン現物ETF、11月は約62億ドルの純流出　Farside集計で月間最大",
@@ -708,5 +732,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-04T07:05:16+09:00"
+  "updatedAt": "2026-12-05T07:02:07+09:00"
 }
