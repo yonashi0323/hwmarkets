@@ -1,8 +1,40 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T07:05:16+09:00",
+  "updatedAt": "2026-12-05T07:02:07+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-04-minimax-m4-api",
+      "date": "2026-12-04",
+      "title": "中国MiniMax、新モデル「M4」をAPIで提供　モデルの重みは安全評価後に公開へ",
+      "summary": "中国のMiniMaxは12月4日、画像など複数の形式を扱う新モデル「M4」を発表し、APIとMiniMax Codeなどで提供を始めました。入力は最大100万トークンに対応し、API料金は100万トークンあたり入力0.80ドル、出力3.10ドルです。モデルの重みは、社内外の安全評価を終えてから公開する方針です。",
+      "category": "AIモデル",
+      "sourceName": "MiniMax公式発表",
+      "sourceUrl": "https://www.minimax.io/blog/m4",
+      "marketNote": "MiniMaxは、処理中のデータを保持するメモリーの使用量を抑える設計で、Huaweiやアリババ傘下T-Headのチップを活用したと説明しています。異なるモデルとチップを組み合わせた同社の性能比較は、チップ単体の優劣を示すものではありません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-05T07:02:07+09:00"
+    },
+    {
+      "id": "2026-12-02-google-gemini-4-live-translate",
+      "date": "2026-12-02",
+      "title": "Google、即時音声応答の「Gemini 4 Live」と70以上の言語に対応する音声翻訳モデルを発表",
+      "summary": "Googleは12月2日、リアルタイム音声会話向け「Gemini 4 Live」と、発話を別の言語の音声に変換する「Gemini 4 Live Translate」を発表しました。両モデルはGemini Live APIで提供を開始。会話モデルはGeminiアプリでも利用でき、翻訳モデルはGoogle翻訳とGoogle Meetへ順次展開します。",
+      "category": "AIモデル",
+      "sourceName": "Google公式発表",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "relatedSources": [
+        {
+          "name": "Gemini API公式リリースノート",
+          "url": "https://ai.google.dev/gemini-api/docs/changelog#12-02-2026"
+        }
+      ],
+      "marketNote": "Googleの測定では、会話モデルが最初の音声を返すまでの時間は0.39秒に短縮。翻訳モデルは従来の3秒超から2秒未満で訳し始めます。いずれも同社の測定結果で、通信環境や使い方によって実際の待ち時間は変わります。",
+      "tickers": [
+        "GOOGL"
+      ],
+      "verifiedAt": "2026-12-05T07:02:07+09:00"
+    },
     {
       "id": "2026-12-01-aws-ec2-p7-vera-rubin-general-availability",
       "date": "2026-12-01",
