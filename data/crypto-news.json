@@ -3,6 +3,51 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-05-bitcoin-below-41000-post-quantum-guidance",
+      "date": "2026-12-05",
+      "title": "ビットコイン、一時4万1,000ドル割れ　米当局は耐量子暗号への移行を促す",
+      "summary": "Coinbase ExchangeのBTC/USDデータでは、ビットコインは12月4日（UTC）に4万1,679ドルまで下げ、5日の確認時点では一時約4万810ドルを付けました。米国の現物ビットコインETFは、Farside Investorsの集計で4日に5億3,570万ドル、前日の3日に7億1,560万ドルの純流出でした。",
+      "category": "市場・取引所",
+      "sourceName": "Coinbase Exchange（BTC/USD取引データ）",
+      "sourceUrl": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-12-04T00%3A00%3A00Z&end=2026-12-05T00%3A00%3A00Z",
+      "relatedSources": [
+        {
+          "name": "Farside Investors（日次ETF資金フロー）",
+          "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+        },
+        {
+          "name": "米ONCD・NSA・CISA共同声明",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        }
+      ],
+      "marketNote": "米ONCD・NSA・CISAは12月2日、耐量子暗号への移行を促す一方、最近のAIの進歩は現行の暗号技術に対する差し迫った広範な脅威ではないと評価しました。声明はビットコインの署名が破られたとするものではなく、値下がりの原因を特定するものでもありません。",
+      "tickers": [
+        "BTC",
+        "IBIT"
+      ],
+      "verifiedAt": "2026-12-06T06:57:09+09:00"
+    },
+    {
+      "id": "2026-12-05-bittensor-post-quantum-wallet-signatures",
+      "date": "2026-12-05",
+      "title": "Bittensor、メインネットで3種類の耐量子署名が利用可能に",
+      "summary": "Bittensorのメインネットでは、取引に署名する方式としてML-DSA-65、Falcon-512、Falcon-1024が利用できます。公式文書によると、ML-DSA-65は比較した3方式の中で署名処理が最も速く、Falcon-512は鍵と署名が最も小さく、Falcon-1024は最も高い安全性区分を目標とします。いずれも固定鍵と、取引がチェーンに取り込まれるたびに署名鍵を更新する方式を選べます。",
+      "category": "プロトコル・技術",
+      "sourceName": "Bittensor公式ウォレット文書",
+      "sourceUrl": "https://www.bittensor.com/docs/guides/wallet-crypto-types",
+      "relatedSources": [
+        {
+          "name": "Bittensor.ai（関連機能を導入したRuntime 488）",
+          "url": "https://bittensor.ai/explorer/runtime/488"
+        }
+      ],
+      "marketNote": "既存のウォレットが自動で耐量子署名に切り替わるわけではありません。鍵の自動更新と署名方式は別の機能で、従来方式の鍵を更新するだけでは耐量子署名にはなりません。",
+      "tickers": [
+        "TAO"
+      ],
+      "verifiedAt": "2026-12-06T06:57:09+09:00"
+    },
+    {
       "id": "2026-12-03-bittensor-runtime-498-gamma",
       "date": "2026-12-03",
       "title": "Bittensor、メインネットを更新　AIサービス用クレジット「Gamma」の送金とEVM連携に対応",
@@ -732,5 +777,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-05T07:02:07+09:00"
+  "updatedAt": "2026-12-06T06:57:09+09:00"
 }
