@@ -1,8 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T07:02:07+09:00",
+  "updatedAt": "2026-12-06T06:57:09+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-04-openai-revenue-run-rate-wsj",
+      "date": "2026-12-04",
+      "title": "OpenAI、11月末の年換算売上高が約500億ドルで伸び悩み　米WSJ報道",
+      "summary": "米ウォール・ストリート・ジャーナル（WSJ）は12月4日（UTC）、OpenAIの11月末時点の年換算売上高が約500億ドルで、約2カ月前とほぼ同水準だったと関係者の話として報じました。第4四半期の社内見通しを約2割下回る水準だとしています。",
+      "category": "決算・設備投資",
+      "sourceName": "ウォール・ストリート・ジャーナル",
+      "sourceUrl": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "marketNote": "年換算売上高は、契約中のサブスクリプションと直近の利用をもとに推計した指標で、年度の実績売上高や利益ではありません。数字はOpenAIの決算発表ではなく、WSJの取材に基づきます。",
+      "tickers": [],
+      "verifiedAt": "2026-12-06T06:57:09+09:00"
+    },
     {
       "id": "2026-12-04-minimax-m4-api",
       "date": "2026-12-04",
