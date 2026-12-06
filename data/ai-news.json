@@ -1,8 +1,23 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T06:57:09+09:00",
+  "updatedAt": "2026-12-07T07:06:07+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-04-tsmc-arizona-fifth-fab-groundbreaking",
+      "date": "2026-12-04",
+      "title": "TSMC、米アリゾナ州で先端半導体の第5工場に着工",
+      "summary": "TSMCは12月4日、米アリゾナ州フェニックスで第5工場の起工式を開き、拡張する南キャンパスを披露しました。北・南キャンパス全体では4nm、3nm、2nm、次世代のA14での製造と、現地での先端パッケージングを計画しています。",
+      "category": "半導体・インフラ",
+      "sourceName": "TSMC公式発表",
+      "sourceUrl": "https://pr.tsmc.com/english/news/3358",
+      "marketNote": "AI向けなどの先端チップを米国で製造し、複数のチップを組み合わせる後工程も現地で行う計画です。今回の発表は着工であり、第5工場の量産開始ではありません。",
+      "tickers": [
+        "TSM",
+        "2330.TW"
+      ],
+      "verifiedAt": "2026-12-07T07:06:07+09:00"
+    },
     {
       "id": "2026-12-04-openai-revenue-run-rate-wsj",
       "date": "2026-12-04",
