@@ -30,8 +30,8 @@
     {
       "id": "2026-12-05-bittensor-post-quantum-wallet-signatures",
       "date": "2026-12-05",
-      "title": "Bittensor、メインネットで3種類の耐量子署名が利用可能に",
-      "summary": "Bittensorのメインネットでは、取引に署名する方式としてML-DSA-65、Falcon-512、Falcon-1024が利用できます。公式文書によると、ML-DSA-65は比較した3方式の中で署名処理が最も速く、Falcon-512は鍵と署名が最も小さく、Falcon-1024は最も高い安全性区分を目標とします。いずれも固定鍵と、取引がチェーンに取り込まれるたびに署名鍵を更新する方式を選べます。",
+      "title": "Bittensor財団、メインネットで使える3種類の耐量子署名を案内",
+      "summary": "Bittensor財団は12月5日、メインネットでML-DSA-65、Falcon-512、Falcon-1024の3種類の耐量子署名が利用できると案内しました。対応機能は11月に導入・有効化されており、12月5日は提供開始日ではありません。公式文書によると、ML-DSA-65は比較した3方式の中で署名処理が最も速く、Falcon-512は鍵と署名が最も小さく、Falcon-1024は最も高い安全性区分を目標とします。いずれも固定鍵と、取引がチェーンに取り込まれるたびに署名鍵を更新する方式を選べます。",
       "category": "プロトコル・技術",
       "sourceName": "Bittensor公式ウォレット文書",
       "sourceUrl": "https://www.bittensor.com/docs/guides/wallet-crypto-types",
@@ -39,13 +39,23 @@
         {
           "name": "Bittensor.ai（関連機能を導入したRuntime 488）",
           "url": "https://bittensor.ai/explorer/runtime/488"
+        },
+        {
+          "name": "Taostats（耐量子ウォレットの導入経緯）",
+          "url": "https://taostats.io/pl/docs/concepts/protocol-changes/quantum-wallets"
         }
       ],
       "marketNote": "既存のウォレットが自動で耐量子署名に切り替わるわけではありません。鍵の自動更新と署名方式は別の機能で、従来方式の鍵を更新するだけでは耐量子署名にはなりません。",
       "tickers": [
         "TAO"
       ],
-      "verifiedAt": "2026-12-06T06:57:09+09:00"
+      "verifiedAt": "2026-12-06T06:57:09+09:00",
+      "history": [
+        {
+          "at": "2026-12-06T12:42:35+09:00",
+          "note": "12月5日は財団による案内の日で、メインネットでの有効化は11月だったことを明記しました。公開日・記事IDは変更していません。"
+        }
+      ]
     },
     {
       "id": "2026-12-03-bittensor-runtime-498-gamma",
@@ -777,5 +787,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-06T06:57:09+09:00"
+  "updatedAt": "2026-12-06T12:42:35+09:00"
 }
