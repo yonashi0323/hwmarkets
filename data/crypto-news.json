@@ -58,6 +58,20 @@
       ]
     },
     {
+      "id": "2026-12-04-jpyc-ex-redemption-limit-per-request",
+      "date": "2026-12-04",
+      "title": "円ステーブルコインJPYC、償還上限を「1日100万円」から「1回100万円」に変更",
+      "summary": "JPYC社は12月4日、発行・償還サービス「JPYC EX」で、JPYCを円に戻す際の上限を1日100万円から1回100万円に変更したと発表しました。発行の上限は従来から1回100万円で、短時間に償還を連続申請することは引き続きできません。",
+      "category": "市場・取引所",
+      "sourceName": "JPYC株式会社の公式発表（PR TIMES掲載）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000336.000054018.html",
+      "marketNote": "変わったのは発行元サービスの償還ルールです。1回で円に戻せる上限額が増えたわけではなく、法令上の上限変更でもありません。",
+      "tickers": [
+        "JPYC"
+      ],
+      "verifiedAt": "2026-12-07T07:06:07+09:00"
+    },
+    {
       "id": "2026-12-03-bittensor-runtime-498-gamma",
       "date": "2026-12-03",
       "title": "Bittensor、メインネットを更新　AIサービス用クレジット「Gamma」の送金とEVM連携に対応",
@@ -80,6 +94,21 @@
         "TAO"
       ],
       "verifiedAt": "2026-12-05T07:02:07+09:00"
+    },
+    {
+      "id": "2026-12-02-nri-digital-asset-canton-tokenized-jgb-deposits-mou",
+      "date": "2026-12-02",
+      "title": "野村総研とDigital Assetが基本合意　日本国債や預金のトークン化を検討",
+      "summary": "野村総合研究所（NRI）とDigital Assetは12月2日、ブロックチェーン基盤「Canton Network」を使ったサービスを日本の金融機関向けに検討することで基本合意しました。日本国債や預金などをトークンとして扱う用途を検討し、金融機関がネットワークに参加する際の支援でも協力します。",
+      "category": "決算・企業",
+      "sourceName": "野村総合研究所の公式発表",
+      "sourceUrl": "https://communication.nri.com/jp/news/info/20261202_1.html",
+      "marketNote": "NRIは既存の証券業務向けシステム「I-STAR」の知見を活用する方針です。今回の合意は非独占で、個別の国債や預金の発行・取引開始を発表したものではありません。",
+      "tickers": [
+        "4307.T",
+        "CC"
+      ],
+      "verifiedAt": "2026-12-07T07:06:07+09:00"
     },
     {
       "id": "2026-11-25-bitcoin-etf-record-monthly-outflows",
@@ -787,5 +816,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-06T12:42:35+09:00"
+  "updatedAt": "2026-12-07T07:06:07+09:00"
 }
