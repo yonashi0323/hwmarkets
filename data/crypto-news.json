@@ -3,6 +3,49 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-07-coinbase-bitcoin-post-quantum-research-funding",
+      "date": "2026-12-07",
+      "title": "コインベース、ビットコインの耐量子研究に100万ドルを寄付",
+      "summary": "米コインベースは12月7日、ビットコインの耐量子化などに取り組む研究機関Localhost Researchに100万ドルを寄付すると発表しました。これに先立ち、ビットコイン開発者らは12月3日、耐量子署名を優先課題とし、2027年1月末までに提案の草案をまとめる方針を公表しました。",
+      "category": "プロトコル・技術",
+      "sourceName": "Coinbase公式発表",
+      "sourceUrl": "https://www.coinbase.com/blog/coinbase-donates-1-million-to-localhost-research",
+      "relatedSources": [
+        {
+          "name": "開発者の共同声明（Delving Bitcoin）",
+          "url": "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166"
+        },
+        {
+          "name": "WSJ（ビットコイン・セキュリティ・コンソーシアムの支援）",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/blackrock-fidelity-back-bitcoin-developers-post-quantum-plan-fAUXYxkx3SXiNl38s05p"
+        }
+      ],
+      "marketNote": "WSJによると、ブラックロック、フィデリティ・デジタル・アセッツなどが参加する業界団体も開発者の取り組みを資金・検証面で支援します。1月末は草案の目標で、ネットワークへの採用や既存ウォレットの移行時期が決まったわけではありません。",
+      "tickers": [
+        "BTC",
+        "COIN"
+      ],
+      "verifiedAt": "2026-12-08T07:00:48+09:00"
+    },
+    {
+      "id": "2026-12-07-uk-wholesale-tokenisation-roadmap",
+      "date": "2026-12-07",
+      "title": "英中銀とFCA、トークン化証券の恒久制度を2028年半ばに目指す",
+      "summary": "イングランド銀行と英金融行為規制機構（FCA）は12月7日、機関投資家などが利用する卸売金融市場へのトークン化導入に向け、18項目の工程表を公表しました。トークン化証券の発行・決済を対象とする恒久制度を2028年半ばまでに整え、同年に中央銀行マネーと連携した決済の仕組みを本稼働させる方針です。",
+      "category": "規制・政策",
+      "sourceName": "イングランド銀行・FCA共同発表",
+      "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+      "relatedSources": [
+        {
+          "name": "英国財務省の関連措置",
+          "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke"
+        }
+      ],
+      "marketNote": "英財務省は、既存のデジタル証券の実証枠内で2027年からステーブルコインを決済に使えるようにする方針も示しました。今回の工程表は制度整備の計画で、恒久制度の施行や一般向けの利用開始ではありません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-08T07:00:48+09:00"
+    },
+    {
       "id": "2026-12-05-bitcoin-below-41000-post-quantum-guidance",
       "date": "2026-12-05",
       "title": "ビットコイン、一時4万1,000ドル割れ　米当局は耐量子暗号への移行を促す",
@@ -816,5 +859,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-07T07:06:07+09:00"
+  "updatedAt": "2026-12-08T07:00:48+09:00"
 }
