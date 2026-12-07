@@ -1,8 +1,22 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T07:06:07+09:00",
+  "updatedAt": "2026-12-08T07:00:48+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-04-fujitsu-kozuchi-photon-customer-pilot",
+      "date": "2026-12-04",
+      "title": "富士通、長文LLM推論を効率化する「Kozuchi PHOTON」の顧客実証を開始",
+      "summary": "富士通は12月4日、長文を扱う大規模言語モデル（LLM）の推論を効率化する技術「Kozuchi PHOTON」を使った顧客実証を開始しました。同社の測定では、既存モデルを変換した後の単位時間当たりの処理量は、Laguna S 2.1で11.4倍、Inkling 2 Smallで9.3倍でした。",
+      "category": "AIモデル",
+      "sourceName": "富士通公式発表",
+      "sourceUrl": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
+      "marketNote": "数値は約100万トークンの長文をNVIDIA B300 GPU 4基で並列処理し、過去の計算結果を再利用するキャッシュのヒット率を90%と仮定した富士通の測定です。企業が自社環境で長文を扱う際の計算負担をどこまで減らせるかは、実際の業務での検証が必要です。",
+      "tickers": [
+        "6702.T"
+      ],
+      "verifiedAt": "2026-12-08T07:00:48+09:00"
+    },
     {
       "id": "2026-12-04-tsmc-arizona-fifth-fab-groundbreaking",
       "date": "2026-12-04",
