@@ -3,6 +3,36 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-08-sec-broker-dealer-crypto-custody-proposal",
+      "date": "2026-12-08",
+      "title": "米SEC、証券会社による暗号資産の預かりに関する規則案を公表",
+      "summary": "米証券取引委員会（SEC）は12月8日、証券会社が扱うトークン化証券や、証券に当たらない暗号資産に対する自己資本・顧客保護の規則案を公表しました。非証券の暗号資産を顧客から預かる場合の保管や、関連する顧客資金を分けて確保する要件などを盛り込んでいます。",
+      "category": "規制・政策",
+      "sourceName": "米SEC公式発表",
+      "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "relatedSources": [
+        {
+          "name": "SEC規則案（S7-2026-41）",
+          "url": "https://www.sec.gov/rules-regulations/2026/12/s7-2026-41"
+        }
+      ],
+      "marketNote": "採用されれば米証券会社が暗号資産の保管サービスを提供する際の要件が明確になります。現時点では提案で、米連邦官報への掲載から60日間、意見を募集します。",
+      "tickers": [],
+      "verifiedAt": "2026-12-09T07:02:35+09:00"
+    },
+    {
+      "id": "2026-12-07-stblpay-jpyc-merchant-launch",
+      "date": "2026-12-07",
+      "title": "暗号屋、加盟店がJPYCで売上を受け取れる「すてぶるペイ」を一般公開",
+      "summary": "福岡の合同会社暗号屋は12月7日、銀行振込を起点に使える決済サービス「すてぶるペイ」を一般公開し、加盟店の募集を始めました。購入者は円で振り込めますが、加盟店への売上の受け取りは円の銀行入金ではなく、自社のウォレットへの円建てステーブルコインJPYCです。",
+      "category": "市場・取引所",
+      "sourceName": "暗号屋公式発表（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000053.000062107.html",
+      "marketNote": "初回の銀行振込利用にはJPYC EXでの口座開設・本人確認が必要で、加盟店向けの決済手数料は一律5%です。JPYCの支払い用途が広がる一例ですが、加盟店数や決済実績は公表されていません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-09T07:02:35+09:00"
+    },
+    {
       "id": "2026-12-07-coinbase-bitcoin-post-quantum-research-funding",
       "date": "2026-12-07",
       "title": "コインベース、ビットコインの耐量子研究に100万ドルを寄付",
@@ -859,5 +889,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-08T07:00:48+09:00"
+  "updatedAt": "2026-12-09T07:02:35+09:00"
 }
