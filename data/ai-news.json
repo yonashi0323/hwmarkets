@@ -1,8 +1,37 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:00:48+09:00",
+  "updatedAt": "2026-12-09T07:02:35+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-08-ntt-emerald-ai-power-flexibility-mou",
+      "date": "2026-12-08",
+      "title": "NTTドコモビジネスと米Emerald AI、電力需給に合わせたAI処理を国内で検討",
+      "summary": "NTTドコモビジネスと米Emerald AIは12月8日、データセンターの電力利用を効率化するための覚書を締結したと発表しました。電力の需給に応じてAI処理の時間帯や実行拠点を変えるEmerald AIの技術を、日本のデータセンターで活用できるか検討します。",
+      "category": "半導体・インフラ",
+      "sourceName": "NTTドコモビジネス・Emerald AI共同発表",
+      "sourceUrl": "https://www.atpress.ne.jp/news/656538",
+      "marketNote": "電力が足りない時間帯や地域から処理を移せれば、既存の電力設備を使いやすくなる可能性があります。今回は検討の合意で、国内の導入拠点や削減効果は発表されていません。",
+      "tickers": [
+        "9432.T"
+      ],
+      "verifiedAt": "2026-12-09T07:02:35+09:00"
+    },
+    {
+      "id": "2026-12-08-renesas-aixtron-gan-repeat-order",
+      "date": "2026-12-08",
+      "title": "ルネサス、GaN製造装置を追加発注　AIデータセンターの電源需要を見込む",
+      "summary": "ドイツの製造装置メーカーAIXTRONは12月8日、ルネサスエレクトロニクスから窒化ガリウム（GaN）半導体の製造装置を複数受注したと発表しました。追加発注には、ルネサスにとって初めてとなる「G10-GaN」装置が含まれます。",
+      "category": "半導体・インフラ",
+      "sourceName": "AIXTRON公式IR",
+      "sourceUrl": "https://www.aixtron.com/en/investors/news/AIXTRON%20supports%20Renesas%E2%80%99%20GaN%20expansion%20with%20G10-GaN%20cluster%20to%20address%20growing%20AI%20data%20center%20demand_n8088099",
+      "marketNote": "GaNはサーバーラックの電源に加え、GPUの近くで電力を変換する用途でも活用が進んでいます。今回の発表は装置受注で、契約額や新装置を使った量産開始時期は示されていません。",
+      "tickers": [
+        "6723.T",
+        "AIXA.DE"
+      ],
+      "verifiedAt": "2026-12-09T07:02:35+09:00"
+    },
     {
       "id": "2026-12-04-fujitsu-kozuchi-photon-customer-pilot",
       "date": "2026-12-04",
