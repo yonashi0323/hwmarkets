@@ -1,8 +1,42 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T07:02:35+09:00",
+  "updatedAt": "2026-12-10T07:00:42+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-09-semi-equipment-2028-forecast",
+      "date": "2026-12-09",
+      "title": "半導体製造装置、2028年に2,790億ドルへ　SEMIが年央予測を上方修正",
+      "summary": "業界団体SEMIは東京のSEMICON Japanで年末見通しを公表し、世界の半導体製造装置売上高を2026年は前年比35.1%増の1,820億ドル、2027年は2,400億ドル、2028年は2,790億ドルと予測しました。2028年の見通しは年央の2,290億ドルから500億ドル引き上げました。",
+      "category": "半導体・インフラ",
+      "sourceName": "SEMI公式発表（年末予測）",
+      "sourceUrl": "https://www.semi.org/jp/news-resources/press/20261209",
+      "relatedSources": [
+        {
+          "name": "SEMIの2026年央予測",
+          "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports"
+        }
+      ],
+      "marketNote": "SEMIはAI向けの先端ロジックやHBMに加え、組立・パッケージング装置も伸びるとみています。同分野の2028年売上高は112億ドル、テスト装置は279億ドルの予測です。いずれも受注実績や個別企業の業績見通しではありません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-10T07:00:42+09:00"
+    },
+    {
+      "id": "2026-12-08-rapidus-core-37-associates",
+      "date": "2026-12-08",
+      "title": "Rapidus、先端半導体の設計・製造を支える連携を17社から37社に拡大",
+      "summary": "Rapidusは12月8日、先端半導体の開発を支援する「Rapidus CORE」を拡充しました。従来の設計支援に、設計資産（IP）、設計自動化ツール、クラウド、チップレットの4分野を加え、参画企業は計37社になりました。クラウドにはAWSジャパンと日本マイクロソフト、チップレットにはアドバンテスト、京セラ、図研などが参加します。",
+      "category": "半導体・インフラ",
+      "sourceName": "Rapidus公式発表",
+      "sourceUrl": "https://www.rapidus.inc/news_topics/news-info/20261208-1/",
+      "marketNote": "顧客がチップの設計から組み立て・試験まで、必要な技術を探しやすくする取り組みです。今回の発表は協力企業の拡充であり、装置の発注、顧客の獲得、量産の開始を示すものではありません。",
+      "tickers": [
+        "6857.T",
+        "6971.T",
+        "6947.T"
+      ],
+      "verifiedAt": "2026-12-10T07:00:42+09:00"
+    },
     {
       "id": "2026-12-08-ntt-emerald-ai-power-flexibility-mou",
       "date": "2026-12-08",
