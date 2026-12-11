@@ -43,12 +43,29 @@ function load(){
   try{raw=localStorage.getItem(keyFor(owner));state=raw===null?emptyPortfolio():normalizePortfolio(JSON.parse(raw));}
   catch{state=emptyPortfolio();storageError='保存データを読み込めません。データの上書きを防ぐため編集を停止しています。バックアップを保存し、正常なバックアップから「復元」するか、ブラウザの保存設定を確認してください。';}
 }
-function save(next,{recover=false}={}){
+async function save(next,{recover=false}={}){
   if(storageError&&!recover)return false;
+  const expectedOwner=owner, expectedRaw=raw, key=keyFor(owner);
+  if(!navigator.locks?.request){
+    notice='同時保存を保護できないため保存を停止しました。対応ブラウザのHTTPSページで開いてください。';
+    render();return false;
+  }
   try{
-    if(localStorage.getItem(keyFor(owner))!==raw){load();notice='別のタブでデータが変更されました。最新の状態を読み込みました。もう一度操作してください。';render();return false;}
-    const normalized=normalizePortfolio(next),text=JSON.stringify(normalized);localStorage.setItem(keyFor(owner),text);raw=text;state=normalized;storageError='';notice='この端末に保存しました。';return true;
-  }catch{notice='保存できませんでした。ブラウザの保存容量・設定を確認してください。入力した内容はまだ保存されていません。';render();return false;}
+    const normalized=normalizePortfolio(next),text=JSON.stringify(normalized);
+    return await navigator.locks.request(key,()=>{
+      if(owner!==expectedOwner)return false;
+      if(raw!==expectedRaw||localStorage.getItem(key)!==expectedRaw){
+        load();notice='別の操作で保有情報が変更されました。最新の内容を確認して、もう一度操作してください。';
+        render();return false;
+      }
+      localStorage.setItem(key,text);
+      raw=text;state=normalized;storageError='';notice='この端末に保存しました。';
+      return true;
+    });
+  }catch{
+    notice='保存できませんでした。ブラウザの保存容量・設定を確認してください。';
+    render();return false;
+  }
 }
 function quotes(){
   if(!quotePayload||Date.now()-Date.parse(quotePayload.fetchedAt)>30*60*1000)return new Map();
@@ -135,7 +152,7 @@ function openForm(position=null,preset=null){
 by('pfType').addEventListener('change',()=>{if(by('pfType').value==='crypto'&&!editing)by('pfPricing').value='cmc';formMode();});by('pfPricing').addEventListener('change',formMode);
 by('pfClose').addEventListener('click',()=>dialog.close());by('pfCancel').addEventListener('click',()=>dialog.close());
 by('pfAdd').addEventListener('click',()=>openForm());by('pfEmptyAdd').addEventListener('click',()=>openForm());
-by('pfForm').addEventListener('submit',event=>{
+by('pfForm').addEventListener('submit',async event=>{
   event.preventDefault();by('pfFormError').hidden=true;
   try{
     if(owner!==editOwner||raw!==editSnapshot)throw Error('保存先またはデータが変更されました。閉じてからもう一度入力してください。');
@@ -145,17 +162,17 @@ by('pfForm').addEventListener('submit',event=>{
     const retainCSV=editing?.priceSource==='csv'&&type==='stock'&&currency==='JPY'&&stockCode===editing.stockCode&&currentPrice===editing.currentPrice;
     const position=normalizePosition({id:editing?.id||crypto.randomUUID(),type,pricing,coinId,name:cmc?coin.name:by('pfName').value,symbol:cmc?coin.symbol:by('pfSymbol').value,quantity:Number(by('pfQuantity').value),averageCost:Number(by('pfAverage').value),currentPrice,currency,stockCode,priceSource:retainCSV?'csv':'manual',priceImportedAt:retainCSV?editing.priceImportedAt:null});
     const positions=editing?state.positions.map(p=>p.id===editing.id?position:p):[...state.positions,position];
-    if(!save({...state,positions}))throw Error(notice||'保存できませんでした。');undo=null;by('pfDeleteBox').hidden=true;dialog.close();render();by('pfAdd').focus();
+    if(!await save({...state,positions}))throw Error(notice||'保存できませんでした。');undo=null;by('pfDeleteBox').hidden=true;dialog.close();render();by('pfAdd').focus();
   }catch(error){by('pfFormError').textContent=error.message;by('pfFormError').hidden=false;}
 });
-by('pfFxForm').addEventListener('submit',event=>{event.preventDefault();const rate=Number(by('pfFx').value);if(!(Number.isFinite(rate)&&rate>0&&rate<=1e6))return;if(save({...state,usdJpy:rate})){undo=null;render();}});
+by('pfFxForm').addEventListener('submit',async event=>{event.preventDefault();const rate=Number(by('pfFx').value);if(!(Number.isFinite(rate)&&rate>0&&rate<=1e6))return;if(await save({...state,usdJpy:rate})){undo=null;render();}});
 root.addEventListener('click',event=>{
   const edit=event.target.closest('[data-pf-edit]'),remove=event.target.closest('[data-pf-delete]'),tab=event.target.closest('[data-pf-filter]');
   if(edit)openForm(state.positions.find(p=>p.id===edit.dataset.pfEdit));
   if(tab){filter=tab.dataset.pfFilter;render();}
-  if(remove){const position=state.positions.find(p=>p.id===remove.dataset.pfDelete);if(!position||storageError)return;const box=by('pfDeleteBox');box.replaceChildren();const text=document.createElement('p');text.textContent=position.name+'の保有情報を削除しますか？';const actions=document.createElement('div');actions.className='pf-actions';const cancel=document.createElement('button');cancel.className='button';cancel.textContent='キャンセル';cancel.addEventListener('click',()=>box.hidden=true);const yes=document.createElement('button');yes.className='button';yes.textContent='削除する';yes.addEventListener('click',()=>{const index=state.positions.findIndex(p=>p.id===position.id);if(index<0)return;if(save({...state,positions:state.positions.filter(p=>p.id!==position.id)})){undo={position,index,owner};box.hidden=true;notice='';render();}});actions.append(cancel,yes);box.append(text,actions);box.hidden=false;cancel.focus();}
+  if(remove){const position=state.positions.find(p=>p.id===remove.dataset.pfDelete);if(!position||storageError)return;const box=by('pfDeleteBox');box.replaceChildren();const text=document.createElement('p');text.textContent=position.name+'の保有情報を削除しますか？';const actions=document.createElement('div');actions.className='pf-actions';const cancel=document.createElement('button');cancel.className='button';cancel.textContent='キャンセル';cancel.addEventListener('click',()=>box.hidden=true);const yes=document.createElement('button');yes.className='button';yes.textContent='削除する';yes.addEventListener('click',async()=>{const index=state.positions.findIndex(p=>p.id===position.id);if(index<0)return;if(await save({...state,positions:state.positions.filter(p=>p.id!==position.id)})){undo={position,index,owner};box.hidden=true;notice='';render();}});actions.append(cancel,yes);box.append(text,actions);box.hidden=false;cancel.focus();}
 });
-by('pfUndo').addEventListener('click',()=>{if(!undo||undo.owner!==owner||state.positions.some(p=>p.id===undo.position.id))return;const positions=[...state.positions];positions.splice(undo.index,0,undo.position);if(save({...state,positions})){undo=null;render();}});
+by('pfUndo').addEventListener('click',async()=>{if(!undo||undo.owner!==owner||state.positions.some(p=>p.id===undo.position.id))return;const positions=[...state.positions];positions.splice(undo.index,0,undo.position);if(await save({...state,positions})){undo=null;render();}});
 by('pfRefresh').addEventListener('click',()=>refresh({force:true}));
 by('pfExport').addEventListener('click',()=>{
   const text=storageError?raw:JSON.stringify(state,null,2);if(text===null){notice='保存データを読み出せないため、バックアップできませんでした。';render();return;}
@@ -167,12 +184,12 @@ by('pfImportFile').addEventListener('change',async()=>{
   try{if(file.size>256000)throw Error();const value=normalizePortfolio(JSON.parse(await file.text()));if(owner!==expectedOwner||raw!==expectedRaw)return;importDraft={state:value,owner,raw};by('pfImportText').textContent=value.positions.length+'銘柄のバックアップを読み込みました。'+(storageError?'読み込めない現在の保存データ':('現在の'+state.positions.length+'銘柄と換算レート'))+'を置き換えます。先にバックアップを保存しておくことをおすすめします。';importDialog.showModal();}
   catch{notice='このファイルを復元できません。HWMarketsのポートフォリオ用バックアップを選んでください。';render();}
 });
-by('pfImportCancel').addEventListener('click',()=>{importDraft=null;importDialog.close();});by('pfImportApply').addEventListener('click',()=>{if(!importDraft||owner!==importDraft.owner||raw!==importDraft.raw){importDialog.close();return;}if(save(importDraft.state,{recover:true})){undo=null;importDialog.close();importDraft=null;render();}});
+by('pfImportCancel').addEventListener('click',()=>{importDraft=null;importDialog.close();});by('pfImportApply').addEventListener('click',async()=>{if(!importDraft||owner!==importDraft.owner||raw!==importDraft.raw){importDialog.close();return;}if(await save(importDraft.state,{recover:true})){undo=null;importDialog.close();importDraft=null;render();}});
 function switchOwner(){owner=window.HWWorkspace?.getOwner?.()??null;undo=null;editing=null;dialog.close();importDialog.close();by('pfDeleteBox').hidden=true;load();render();}
 window.addEventListener('hw:owner-changed',switchOwner);
 window.addEventListener('storage',event=>{if(event.key!==keyFor(owner)&&event.key!==null)return;dialog.close();importDialog.close();undo=null;by('pfDeleteBox').hidden=true;load();notice='別のタブの変更を読み込みました。';render();});
 load();render();
-const japanTools=attachJapanPortfolio({root,getPortfolio:()=>state,getOwner:()=>owner,getRevision:()=>raw,commit:positions=>{if(!save({...state,positions}))return false;undo=null;by('pfDeleteBox').hidden=true;render();return true;},onCompany:company=>openForm(null,company)});
+const japanTools=attachJapanPortfolio({root,getPortfolio:()=>state,getOwner:()=>owner,getRevision:()=>raw,commit:async positions=>{if(!await save({...state,positions}))return false;undo=null;by('pfDeleteBox').hidden=true;render();return true;},onCompany:company=>openForm(null,company)});
 window.HWPortfolio=Object.freeze({show(){shown=true;render();refresh();},hide(){shown=false;dialog.close();importDialog.close();japanTools.close();},refresh:()=>refresh({force:true})});
 if(location.hash==='#portfolio'){shown=true;refresh();}
 setInterval(()=>{if(shown&&!document.hidden){render();refresh();}},5*60*1000);

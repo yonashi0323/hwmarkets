@@ -88,9 +88,9 @@ export function attachJapanPortfolio({root,getPortfolio,getOwner,getRevision,com
       by('pfCsvPlan').hidden=false;by('pfCsvApply').disabled=!plan.changes.length;by('pfCsvApply').textContent=plan.changes.length+'銘柄に反映する';
     }catch(error){plan=null;showErrors([{message:error.message||'反映内容を作成できませんでした。'}]);}
   });
-  by('pfCsvApply').addEventListener('click',()=>{
+  by('pfCsvApply').addEventListener('click',async()=>{
     if(!by('pfCsvConfirm').checked||!plan?.positions||!plan.changes.length||snapshot?.owner!==getOwner()||snapshot?.revision!==getRevision()){clearPlan();showErrors([{message:'保有情報または保存先が変更されました。CSVを選び直してください。'}]);return;}
-    if(commit(plan.positions)){closeImport();}else{clearPlan();showErrors([{message:'保存できませんでした。保存先と最新の保有情報を確認し、CSVを選び直してください。'}]);}
+    if(await commit(plan.positions)){closeImport();}else{clearPlan();showErrors([{message:'保存できませんでした。保存先と最新の保有情報を確認し、CSVを選び直してください。'}]);}
   });
   by('pfCsvTemplate').addEventListener('click',()=>{
     const blob=new Blob(['\uFEFF銘柄コード,銘柄名,保有数量,平均購入単価,現在値\r\n7203,トヨタ自動車,,,\r\n'],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='HWMarkets-日本株入力用.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);
