@@ -69,8 +69,8 @@
   const workspace=window.HWWorkspace;
   let session={configured:null,user:null,cloudEnabled:false},generation=0,readSequence=0,mutationBusy=false,loading=false;
   let authMode=location.hash==='#signup'?'signup':'login',formState='email',notice='',noticeError=false,syncReady=false,syncState='idle',syncMessage='',pendingPreferences=null;
-  let saveTimer,saveRunning=false,needsExplicitSave=false,preferenceRevision=0,draftEmail=readEmail();
-  const cancelWrites=()=>{clearTimeout(saveTimer);pendingPreferences=null;saveRunning=false;needsExplicitSave=false;};
+  let saveTimer,saveRunning=false,needsExplicitSave=false,syncChoice=null,cloudConflict=false,draftEmail=readEmail();
+  const cancelWrites=()=>{clearTimeout(saveTimer);pendingPreferences=null;saveRunning=false;needsExplicitSave=false;syncChoice=null;cloudConflict=false;};
   function render(){
     const user=session.user;
     const signup=authMode==='signup';
@@ -86,7 +86,8 @@
     }
     if(user){
       const cloud=session.cloudEnabled===true;
-      content.innerHTML='<div class="hw-account-profile"><span class="hw-account-profile-icon">'+userIcon+'</span><div><small>SIGNED IN</small><strong>'+escape(user.email)+'</strong></div></div><div class="hw-account-card"><h3>'+(cloud?'あなたのマーケット設定':'このブラウザのマーケット設定')+'</h3><p>'+(cloud?'ボード・お気に入り・表示設定をアカウントに保存します。ログアウトすると、ゲストのボードに戻ります。':'アカウントごとの設定をこのブラウザに保存します。現在、別の端末への同期は利用できません。')+'</p><p class="hw-account-status '+(syncState==='error'?'is-error':'')+'" id="accountSyncStatus" role="status">'+escape(syncMessage||(cloud?'設定を確認しています…':'設定はこの端末に保存されます。'))+'</p>'+(cloud&&(syncState==='error'||needsExplicitSave)?'<button class="button" id="accountSyncRetry" type="button">'+(needsExplicitSave?'このブラウザの変更を保存':'もう一度同期を確認')+'</button>':'')+'</div><div class="hw-account-card" style="margin-top:12px"><h3>ゲストの設定を使う</h3><p>ログイン前に、このブラウザで使っていたボードとお気に入りを引き継げます。現在のアカウント設定が置き換わります。</p><button class="button" id="accountImport" type="button" '+((cloud&&!syncReady)||mutationBusy?'disabled':'')+'>このブラウザの設定を引き継ぐ</button></div>'+(notice?'<p class="hw-account-message '+(noticeError?'is-error':'')+'" role="status">'+escape(notice)+'</p>':'')+'<p class="hw-account-hint">ポートフォリオの保有情報は、この端末内だけに保存します。別の端末ではバックアップから復元できます。</p><button class="hw-account-secondary" id="accountLogout" type="button" '+(mutationBusy?'disabled':'')+'>ログアウト</button>';
+      const syncActions=syncChoice?'<p class="hw-account-hint">アカウントの設定を使うと、この端末の未同期の変更は取り消されます。この端末で置き換えると、別の端末で保存した内容が置き換わります。</p><button class="button" id="accountSyncUseCloud" type="button">アカウントの設定を使う</button><button class="hw-account-secondary" id="accountSyncKeepLocal" type="button">この端末の内容で置き換える</button>':cloud&&(syncState==='error'||needsExplicitSave)?'<button class="button" id="accountSyncRetry" type="button">'+(needsExplicitSave?'変更を統合して保存':'もう一度同期を確認')+'</button>':'';
+      content.innerHTML='<div class="hw-account-profile"><span class="hw-account-profile-icon">'+userIcon+'</span><div><small>SIGNED IN</small><strong>'+escape(user.email)+'</strong></div></div><div class="hw-account-card"><h3>'+(cloud?'あなたのマーケット設定':'このブラウザのマーケット設定')+'</h3><p>'+(cloud?'ボード・お気に入り・表示設定をアカウントに保存します。ログアウトすると、ゲストのボードに戻ります。':'アカウントごとの設定をこのブラウザに保存します。現在、別の端末への同期は利用できません。')+'</p><p class="hw-account-status '+(syncState==='error'?'is-error':'')+'" id="accountSyncStatus" role="status">'+escape(syncMessage||(cloud?'設定を確認しています…':'設定はこの端末に保存されます。'))+'</p>'+syncActions+'</div><div class="hw-account-card" style="margin-top:12px"><h3>ゲストの設定を使う</h3><p>ログイン前に、このブラウザで使っていたボードとお気に入りを引き継げます。現在のアカウント設定が置き換わります。</p><button class="button" id="accountImport" type="button" '+((cloud&&!syncReady)||mutationBusy?'disabled':'')+'>このブラウザの設定を引き継ぐ</button></div>'+(notice?'<p class="hw-account-message '+(noticeError?'is-error':'')+'" role="status">'+escape(notice)+'</p>':'')+'<p class="hw-account-hint">ポートフォリオの保有情報は、この端末内だけに保存します。別の端末ではバックアップから復元できます。</p><button class="hw-account-secondary" id="accountLogout" type="button" '+(mutationBusy?'disabled':'')+'>ログアウト</button>';
       byId('accountLogout').addEventListener('click',logout);
       byId('accountImport').addEventListener('click',()=>{
         if(!workspace||!session.user||session.user.id!==user.id||(cloud&&!syncReady))return;
@@ -95,6 +96,17 @@
         if(cloud)queueSave(prefs);else render();
       });
       byId('accountSyncRetry')?.addEventListener('click',()=>{if(syncReady&&needsExplicitSave&&workspace){needsExplicitSave=false;queueSave(workspace.getPreferences());}else loadSession(true);});
+      byId('accountSyncUseCloud')?.addEventListener('click',()=>{
+        if(!syncChoice||session.user?.id!==user.id)return;
+        workspace.acceptCloudSnapshot(syncChoice.preferences,syncChoice.revision,{replace:true});
+        syncChoice=null;needsExplicitSave=false;syncReady=true;cloudConflict=false;
+        updateSync('saved','アカウントの設定を読み込みました。');
+      });
+      byId('accountSyncKeepLocal')?.addEventListener('click',()=>{
+        if(!syncChoice||session.user?.id!==user.id)return;
+        workspace.setCloudBase(syncChoice.preferences,syncChoice.revision);
+        syncChoice=null;needsExplicitSave=false;syncReady=true;cloudConflict=false;queueSave(workspace.getPreferences());
+      });
       return;
     }
     if(formState==='sent'){
@@ -110,27 +122,31 @@
     byId('accountEmailFormEmail').addEventListener('input',event=>{draftEmail=event.target.value;});
   }
   function updateSync(state,message){syncState=state;syncMessage=message;render();}
-  function acceptSession(data,{preserveLocal=false}={}){
+  function acceptSession(data){
     const previousId=session.user?.id??null,nextId=data.user?.id??null,changed=previousId!==nextId;
     if(changed){generation++;cancelWrites();syncReady=false;notice='';workspace?.setOwner(nextId);}
     session=data;
     if(!data.user){syncReady=false;syncState='idle';syncMessage='';render();return;}
     if(!data.cloudEnabled){syncReady=false;syncState='device';syncMessage='設定はこの端末に保存されます。';render();return;}
     if(data.preferencesError){syncReady=false;updateSync('error','アカウントの設定を確認できませんでした。このブラウザの設定は保持されています。');return;}
-    syncReady=true;
-    if(workspace?.hasPendingSync?.())needsExplicitSave=true;
-    if(needsExplicitSave){updateSync('error','このブラウザに未同期の変更があります。保存すると、アカウントの設定が置き換わります。');return;}
-    if(preserveLocal&&!changed){updateSync(pendingPreferences||saveRunning?'saving':'saved',pendingPreferences||saveRunning?'アカウントに保存しています…':'このブラウザの最新の設定を保持しています。');return;}
-    if(data.preferences&&workspace)workspace.applyPreferences(data.preferences,{notify:false,fromCloud:true});
+    if(typeof data.revision!=='string'||!data.revision){syncReady=false;updateSync('error','同期の状態を確認できませんでした。この端末の変更は保持されています。');return;}
+    if(!changed&&saveRunning){updateSync('saving','アカウントに保存しています…');return;}
+    const result=workspace.acceptCloudSnapshot(data.preferences,data.revision);
+    syncChoice=result.needsChoice?{preferences:data.preferences,revision:data.revision}:null;
+    syncReady=!result.needsChoice;needsExplicitSave=result.pending;
+    if(syncChoice){updateSync('error',result.reason==='limit'?'両端末の変更を合わせると登録上限を超えます。使う設定を選んでください。':'この端末に以前の未同期の変更があります。使う設定を選んでください。');return;}
+    if(needsExplicitSave){updateSync(pendingPreferences?'saving':'error',cloudConflict?'別の端末の変更と統合しました。内容を確認して保存してください。':'このブラウザに未同期の変更があります。別の端末の変更を残して保存できます。');return;}
+    cloudConflict=false;
     updateSync('saved',data.preferences?'アカウントの設定を読み込みました。':'次に変更したボードやお気に入りが保存されます。');
   }
   async function loadSession(force=false){
     if(loading&&!force)return;
-    const sequence=++readSequence,expectedGeneration=generation,expectedRevision=preferenceRevision;loading=true;
+    const sequence=++readSequence,expectedGeneration=generation,expectedCloudRevision=workspace?.getCloudSnapshot()?.revision||null;loading=true;
     try{
       const data=validSession(await api());
       if(sequence!==readSequence||expectedGeneration!==generation)return;
-      acceptSession(data,{preserveLocal:expectedRevision!==preferenceRevision});
+      if(data.user?.id===session.user?.id&&expectedCloudRevision!==(workspace?.getCloudSnapshot()?.revision||null))return;
+      acceptSession(data);
     }catch(error){
       if(sequence!==readSequence||expectedGeneration!==generation)return;
       if(session.user){syncReady=false;updateSync('error','アカウントの状態を確認できませんでした。現在のブラウザ設定は保持されています。');}
@@ -152,7 +168,6 @@
   }
   function queueSave(preferences){
     if(!session.user)return;
-    preferenceRevision++;
     if(!session.cloudEnabled){updateSync('device','このブラウザに保存しました。');return;}
     if(!syncReady){needsExplicitSave=true;updateSync('error','このブラウザに保存しました。アカウントの設定を確認できるまで、同期は待機します。');return;}
     pendingPreferences=preferences;syncState='saving';syncMessage='アカウントに保存しています…';render();
@@ -162,20 +177,22 @@
   async function flushSave(expectedGeneration,owner){
     if(saveRunning||!pendingPreferences||generation!==expectedGeneration||session.user?.id!==owner||!syncReady)return;
     const snapshot=workspace?.getSyncSnapshot?.(),preferences=snapshot?.preferences||pendingPreferences;
-    pendingPreferences=null;saveRunning=true;
+    pendingPreferences=null;saveRunning=true;let reload=false;
     try{
-      const result=await api({action:'save',owner,preferences});
+      const result=await api({action:'save',owner,preferences,baseRevision:snapshot?.cloudRevision});
       if(generation!==expectedGeneration||session.user?.id!==owner)return;
-      if(result.saved!==true)throw new Error('Preferences not saved');
-      if(snapshot&&workspace.acknowledgeSync(snapshot)===false)pendingPreferences=workspace.getPreferences();
+      if(result.saved!==true||typeof result.revision!=='string'||!result.revision||!result.preferences)throw new Error('Preferences not saved');
+      if(snapshot&&workspace.acknowledgeCloudSync(snapshot,result.preferences,result.revision)===false){
+        if(workspace.hasPendingSync())pendingPreferences=workspace.getPreferences();else reload=true;
+      }
       if(!pendingPreferences){notice='';needsExplicitSave=false;updateSync('saved','アカウントに保存しました。');}
     }catch(error){
       if(generation!==expectedGeneration||session.user?.id!==owner)return;
       clearTimeout(saveTimer);pendingPreferences=null;needsExplicitSave=true;
       updateSync('error','同期できませんでした。このブラウザの変更は保持されています。');
-      if(error.status===401||error.status===409){syncReady=false;loadSession(true);}
+      if(error.status===401||error.status===409){cloudConflict=error.code==='preferences_conflict';syncReady=false;reload=true;}
     }finally{
-      if(generation===expectedGeneration&&session.user?.id===owner){saveRunning=false;if(pendingPreferences)flushSave(expectedGeneration,owner);}
+      if(generation===expectedGeneration&&session.user?.id===owner){saveRunning=false;if(reload)loadSession(true);else if(pendingPreferences)flushSave(expectedGeneration,owner);}
     }
   }
   async function logout(){
@@ -200,3 +217,4 @@
   window.addEventListener('hashchange',()=>{if(location.hash==='#account'||location.hash==='#signup')openAccount(location.hash==='#signup'?'signup':'login');});
   render();loadSession();if(location.hash==='#account'||location.hash==='#signup')openAccount();
 })();
+

@@ -89,28 +89,40 @@ function readStoredRecord(key){
   try{
     const stored=localStorage.getItem(key);
     const value=stored===null?{}:JSON.parse(stored);
-    const record={preferences:normalizePreferences(value),revision:typeof value?._syncRevision==='string'?value._syncRevision:null};
+    const cloud=value?._cloud;
+    const record={preferences:normalizePreferences(value),revision:typeof value?._syncRevision==='string'?value._syncRevision:null,cloud:cloud&&typeof cloud.revision==='string'&&cloud.revision?{revision:cloud.revision,preferences:immutablePreferences(cloud.preferences)}:null};
     preferenceCache.set(key,record);return record;
   }catch{}
-  return preferenceCache.get(key)||{preferences:normalizePreferences(null),revision:null};
+  return preferenceCache.get(key)||{preferences:normalizePreferences(null),revision:null,cloud:null};
 }
 const readStoredPreferences=key=>readStoredRecord(key).preferences;
 function writeStoredRecord(key,record){
   preferenceCache.set(key,record);
-  try{localStorage.setItem(key,JSON.stringify({...record.preferences,...(record.revision?{_syncRevision:record.revision}:{})}));}catch{}
+  try{localStorage.setItem(key,JSON.stringify({...record.preferences,...(record.revision?{_syncRevision:record.revision}:{}),...(record.cloud?{_cloud:record.cloud}:{})}));}catch{}
 }
 const samePreferences=(a,b)=>JSON.stringify(normalizePreferences(a))===JSON.stringify(normalizePreferences(b));
 const syncKeyFor=owner=>'hwmarkets-account-sync-v1:'+encodeURIComponent(owner);
+function getCloudSnapshot(){
+  if(workspaceOwner===null)return null;
+  return readStoredRecord(storageKeyFor(workspaceOwner)).cloud;
+}
+function rememberCloud(preferences,revision){
+  if(workspaceOwner===null||typeof revision!=='string'||!revision)throw new TypeError('Missing cloud revision');
+  const key=storageKeyFor(workspaceOwner),record=readStoredRecord(key);
+  writeStoredRecord(key,{...record,cloud:{revision,preferences:immutablePreferences(preferences)}});
+}
 function readSyncAck(owner){
   const key=syncKeyFor(owner);
   try{const revision=localStorage.getItem(key);syncAckCache.set(key,revision);return revision;}catch{return syncAckCache.get(key)||null;}
 }
 const newRevision=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
-function mergePreferences(base,local,latest){
+function mergePreferences(base,local,latest,{strict=false}={}){
   const result={...latest};
   for(const [key,max] of [['board',MARKETS.length],['favorites',MARKETS.length],['futuresFavorites',100],['cryptoFavorites',50]]){
     const removed=new Set(base[key].filter(id=>!local[key].includes(id)));
-    result[key]=[...latest[key].filter(id=>!removed.has(id)),...local[key].filter(id=>!base[key].includes(id)&&!latest[key].includes(id))].slice(0,max);
+    const merged=[...latest[key].filter(id=>!removed.has(id)),...local[key].filter(id=>!base[key].includes(id)&&!latest[key].includes(id))];
+    if(strict&&merged.length>max)throw new RangeError('Watchlist limit');
+    result[key]=merged.slice(0,max);
   }
   for(const key of ['compact','focusId','watchView'])if(local[key]!==base[key])result[key]=local[key];
   return normalizePreferences(result);
@@ -135,7 +147,7 @@ function getSyncSnapshot(){
   const record=readStoredRecord(storageKeyFor(workspaceOwner));
   const changed=!samePreferences(getPreferences(),record.preferences);
   adoptPreferences(record.preferences);if(changed)repaintPreferences();
-  return {preferences:getPreferences(),revision:record.revision,pending:workspaceOwner!==null&&!!record.revision&&readSyncAck(workspaceOwner)!==record.revision};
+  return {preferences:getPreferences(),revision:record.revision,cloud:record.cloud,cloudRevision:record.cloud?.revision||null,pending:workspaceOwner!==null&&!!record.revision&&readSyncAck(workspaceOwner)!==record.revision};
 }
 function hasPendingSync(){
   if(workspaceOwner===null)return false;
@@ -148,6 +160,32 @@ function acknowledgeSync(snapshot){
   const key=syncKeyFor(workspaceOwner);syncAckCache.set(key,snapshot.revision);
   try{localStorage.setItem(key,snapshot.revision);}catch{}
   return !hasPendingSync();
+}
+function acceptCloudSnapshot(value,revision,{replace=false}={}){
+  const latest=immutablePreferences(value),snapshot=getSyncSnapshot(),base=snapshot.cloud;
+  let preferences=latest;
+  if(snapshot.pending&&!replace){
+    // A pre-upgrade draft has no common ancestor. Never guess its deletions.
+    if(!base)return {needsChoice:true,reason:'missing_base',pending:true};
+    try{preferences=immutablePreferences(mergePreferences(base.preferences,snapshot.preferences,latest,{strict:true}));}
+    catch{return {needsChoice:true,reason:'limit',pending:true};}
+  }
+  const pending=!samePreferences(preferences,latest);
+  if(typeof revision!=='string'||!revision)throw new TypeError('Missing cloud revision');
+  // The draft and its common ancestor form one localStorage record.
+  writeStoredRecord(storageKeyFor(workspaceOwner),{preferences,revision:pending?newRevision():null,cloud:{revision,preferences:latest}});
+  adoptPreferences(preferences);repaintPreferences();
+  return {needsChoice:false,pending};
+}
+function acknowledgeCloudSync(snapshot,value,revision){
+  const key=storageKeyFor(workspaceOwner),record=readStoredRecord(key),base=record.cloud;
+  // A late HTTP reply must not roll back another tab's newer cloud baseline.
+  if(!base||base.revision!==snapshot.cloudRevision){
+    return base?.revision===revision&&!hasPendingSync();
+  }
+  if(typeof revision!=='string'||!revision)throw new TypeError('Missing cloud revision');
+  writeStoredRecord(key,{...record,cloud:{revision,preferences:immutablePreferences(value)}});
+  return acknowledgeSync(snapshot);
 }
 function updateWatchView(){
   document.querySelectorAll('[data-watch-view]').forEach(b=>{const active=b.dataset.watchView===watchView;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active);});
@@ -176,7 +214,7 @@ function persist({notify=true}={}){
   const preferences=immutablePreferences(mergePreferences(knownPreferences,local,latest.preferences));
   const changed=!samePreferences(preferences,latest.preferences);
   const revision=workspaceOwner!==null&&changed?newRevision():latest.revision;
-  writeStoredRecord(key,{preferences,revision});adoptPreferences(preferences);
+  writeStoredRecord(key,{preferences,revision,cloud:latest.cloud});adoptPreferences(preferences);
   if(!samePreferences(local,preferences))repaintPreferences();
   if(notify)window.dispatchEvent(new CustomEvent('hw:preferences-changed',{detail:Object.freeze({owner:workspaceOwner,preferences})}));
   return preferences;
@@ -194,8 +232,8 @@ function repaintPreferences(){
 }
 function applyPreferences(value,{notify=false,fromCloud=false}={}){
   if(fromCloud&&hasPendingSync())return getSyncSnapshot().preferences;
-  const snapshot=immutablePreferences(value);
-  writeStoredRecord(storageKeyFor(workspaceOwner),{preferences:snapshot,revision:workspaceOwner!==null&&!fromCloud?newRevision():null});
+  const snapshot=immutablePreferences(value),key=storageKeyFor(workspaceOwner),current=readStoredRecord(key);
+  writeStoredRecord(key,{preferences:snapshot,revision:workspaceOwner!==null&&!fromCloud?newRevision():null,cloud:current.cloud});
   adoptPreferences(snapshot);
   repaintPreferences();
   if(notify)window.dispatchEvent(new CustomEvent('hw:preferences-changed',{detail:Object.freeze({owner:workspaceOwner,preferences:snapshot})}));
@@ -220,7 +258,7 @@ window.addEventListener('storage',event=>{
 });
 window.HWWorkspace=Object.freeze({
   getPreferences,
-  getSyncSnapshot,hasPendingSync,acknowledgeSync,
+  getSyncSnapshot,hasPendingSync,acknowledgeSync,getCloudSnapshot,acceptCloudSnapshot,acknowledgeCloudSync,setCloudBase:rememberCloud,
   getOwner:()=>workspaceOwner,
   getGuestPreferences:()=>workspaceOwner===null?getPreferences():immutablePreferences(readStoredPreferences(STORAGE_KEY)),
   applyPreferences,
@@ -454,3 +492,4 @@ if(location.hash==='#sessions')history.replaceState(null,'',location.pathname+lo
 if(location.hash==='#portfolio')setPage('portfolio');else if(location.hash==='#dex')setPage('dex');else if(location.hash==='#watchlist')setPage('watchlist');
 
 window.addEventListener('hashchange',()=>{const route=location.hash.slice(1);if(['portfolio','dex','watchlist'].includes(route)&&route!==page)setPage(route);});
+
