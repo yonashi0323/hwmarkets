@@ -65,17 +65,47 @@
   }
 
   async function getFeed(name) {
-    if (cache[name]) return cache[name];
+
     const res = await fetch(FEEDS[name].url, {cache: 'no-cache'});
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
-    data.items = (data.items || []).slice().sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.verifiedAt || '').localeCompare(a.verifiedAt || ''));
-    return (cache[name] = data);
+    if (!Array.isArray(data?.items)) throw new Error('Invalid news feed');
+    data.items = data.items.slice().sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.verifiedAt || '').localeCompare(a.verifiedAt || ''));
+    return data;
+  }
+
+  function displayFeed(data) {
+    items = data.items;
+    if (!items.some(item => item.category === category)) category = 'all';
+    $('newsUpdated').textContent = data.updatedAt ? `最終更新 ${fmtJst(data.updatedAt)}` : '';
+    if (data.editorialPolicy) $('newsPolicy').textContent = data.editorialPolicy;
+    renderFilters();
+    render();
+  }
+
+  async function refresh(name) {
+    const seq = ++loadSeq;
+    try {
+      const data = await getFeed(name);
+      if (seq !== loadSeq) return;
+      cache[name] = data;
+      displayFeed(data);
+    } catch {
+      if (seq !== loadSeq) return;
+      const previous = cache[name];
+      if (previous) {
+        displayFeed(previous);
+        $('newsUpdated').textContent += ' 更新できなかったため、前回の記事を表示しています。';
+      } else {
+        $('newsList').innerHTML = '<p class="an-status">ニュースを読み込めませんでした。時間をおいて再読み込みしてください。</p>';
+        $('newsUpdated').textContent = '';
+      }
+    }
   }
 
   async function show(name, {push = false} = {}) {
-    tab = FEEDS[name] ? name : 'ai';
-    const f = FEEDS[tab], seq = ++loadSeq;
+    tab = Object.hasOwn(FEEDS, name) ? name : 'ai';
+    const f = FEEDS[tab];
     category = 'all';
     document.querySelectorAll('[data-tab]').forEach(b => { const on = b.dataset.tab === tab; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; });
     $('newsEyebrow').innerHTML = `${f.eyebrow} <span class="eyebrow-line"></span>`;
@@ -86,29 +116,25 @@
     document.title = `${f.label}ニュース | HELLO WORLD Markets（HWMarkets）`;
     const url = tab === 'ai' ? location.pathname : `${location.pathname}?tab=${tab}`;
     if (push) history.pushState({tab}, '', url); else history.replaceState({tab}, '', url);
-    $('newsList').innerHTML = '<p class="an-status">ニュースを読み込んでいます…</p>';
-    $('newsFilters').innerHTML = ''; $('newsCount').textContent = '';
-    try {
-      const data = await getFeed(tab);
-      if (seq !== loadSeq) return;
-      items = data.items;
-      $('newsUpdated').textContent = data.updatedAt ? `最終更新 ${fmtJst(data.updatedAt)}` : '';
-      if (data.editorialPolicy) $('newsPolicy').textContent = data.editorialPolicy;
-      renderFilters();
-      render();
-    } catch (e) {
-      if (seq !== loadSeq) return;
-      $('newsList').innerHTML = '<p class="an-status">ニュースを読み込めませんでした。時間をおいて再読み込みしてください。</p>';
-      $('newsUpdated').textContent = '';
+    if (cache[tab]) {
+      displayFeed(cache[tab]);
+    } else {
+      $('newsList').innerHTML = '<p class="an-status">ニュースを読み込んでいます…</p>';
+      $('newsFilters').innerHTML = ''; $('newsCount').textContent = ''; $('newsUpdated').textContent = '';
     }
+    return refresh(tab);
   }
 
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) refresh(tab);
+  });
   const initial = () => new URLSearchParams(location.search).get('tab') || location.hash.slice(1) || 'ai';
   document.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => { if (b.dataset.tab !== tab) show(b.dataset.tab, {push: true}); }));
   document.querySelector('.an-tabs').addEventListener('keydown', e => {
     if (!['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
     const keys = Object.keys(FEEDS), next = keys[(keys.indexOf(tab) + (e.key === 'ArrowRight' ? 1 : keys.length - 1)) % keys.length];
-    show(next, {push: true}).then(() => document.querySelector(`[data-tab="${next}"]`).focus());
+    show(next, {push: true});
+    document.querySelector(`[data-tab="${next}"]`).focus();
   });
   window.addEventListener('popstate', () => show(initial()));
   $('currentYear').textContent = new Date().getFullYear();
