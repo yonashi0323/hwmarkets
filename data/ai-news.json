@@ -1,8 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T06:56:55+09:00",
+  "updatedAt": "2026-12-12T06:58:42+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-10-hitachi-modular-ai-datacenter-6mw",
+      "date": "2026-12-10",
+      "title": "日立、6MW単位で増設できるAIデータセンターの標準設計を発表",
+      "summary": "日立製作所は12月10日、建屋・配電・冷却を一体で設計したモジュール型AIデータセンターの標準モデルを発表しました。需要に応じて6MW単位で増設でき、NVIDIAのVera Rubinなどのラックが求める電力・冷却に対応する設計です。",
+      "category": "半導体・インフラ",
+      "sourceName": "日立製作所（PR TIMES配信）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000664.000067590.html",
+      "marketNote": "神奈川県内で初号案件を検討しており、2027年度中の竣工が目標です。現時点の発表は標準設計で、施設の着工やGPUの発注を示すものではありません。",
+      "tickers": [
+        "6501.T",
+        "NVDA"
+      ],
+      "verifiedAt": "2026-12-12T06:58:42+09:00"
+    },
+    {
+      "id": "2026-12-10-rapidus-600mm-populated-chiplet-demonstrator",
+      "date": "2026-12-10",
+      "title": "Rapidus、600mm角パネルにチップを実装した試作品を披露",
+      "summary": "RapidusはSEMICON Japanで、600mm角の再配線用パネルにチップを実装した試作品を披露しました。EE Times Japanによると、展示品は1パッケージにロジックチップ2個と広帯域メモリ（HBM）8個を搭載しています。",
+      "category": "半導体・インフラ",
+      "sourceName": "EE Times Japan（展示取材）",
+      "sourceUrl": "https://eetimes.itmedia.co.jp/ee/articles/2612/10/news055.html",
+      "marketNote": "パネルそのものの試作から、複数のチップとメモリを載せた状態の展示へ進みました。良品率や量産時の処理能力、顧客採用はこの展示からは分かりません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-12T06:58:42+09:00",
+      "relatedSources": [
+        {
+          "name": "Rapidusの後工程パイロットライン発表",
+          "url": "https://www.rapidus.inc/news_topics/news-info/rapidus-opens-analysis-center-and-rapidus-chiplet-solutions-2/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-nscale-monarch-construction-financing-pause",
+      "date": "2026-12-09",
+      "title": "Nscale、資金調達の遅れでAnthropic向け米AI施設の工事を一時停止へ",
+      "summary": "Nscaleは米国時間12月9日、ウェストバージニア州のMonarch Compute Campusで工事を段階的に縮小し、資金調達がまとまるまで一時停止する方針を示しました。Reutersが同社の声明を報道しました。Nscaleの米SEC提出書類では、同施設でAnthropicにGPU計算基盤を提供する契約を結んでいます。",
+      "category": "半導体・インフラ",
+      "sourceName": "Reuters（Nscale声明）",
+      "sourceUrl": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+      "marketNote": "工事の一時停止であり、事業の中止やAnthropicとの契約解除ではありません。Nscaleは2027年1〜3月の資金調達完了を見込んでいますが、再開は調達の成立が条件です。",
+      "tickers": [],
+      "verifiedAt": "2026-12-12T06:58:42+09:00",
+      "relatedSources": [
+        {
+          "name": "NscaleのSEC提出書類",
+          "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+        }
+      ]
+    },
     {
       "id": "2026-12-09-kyuden-sendai-ai-datacenter-study",
       "date": "2026-12-09",
