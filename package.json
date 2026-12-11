@@ -6,6 +6,7 @@
     "node": "24.x"
   },
   "dependencies": {
-    "@descope/node-sdk": "2.20.0"
+    "@descope/node-sdk": "2.20.0",
+    "@vercel/blob": "2.9.0"
   }
 }
