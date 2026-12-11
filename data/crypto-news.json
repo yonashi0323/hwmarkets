@@ -3,6 +3,24 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-09-blockchain-association-post-quantum-industry-letter",
+      "date": "2026-12-09",
+      "title": "暗号資産関連83組織、耐量子移行計画の策定・公表を共同書簡で表明",
+      "summary": "米業界団体Blockchain Associationは12月9日、暗号資産関連の83組織が署名した共同書簡を公表しました。署名組織は公開研究と技術協力を支え、適用できる範囲で米NISTの耐量子暗号標準に沿いながら、自らが運営する製品や基盤の移行計画を策定し、公表する方針です。",
+      "category": "プロトコル・技術",
+      "sourceName": "Blockchain Association",
+      "sourceUrl": "https://theblockchainassociation.org/posts/digital-asset-organizations-commit-to-post-quantum-security-in-joint-industry-letter",
+      "marketNote": "共同書簡は業界の取り組み方針で、規制の施行や各ネットワークでの移行完了を意味しません。次に確認すべきなのは、各組織が対象と日程を示すかどうかです。",
+      "tickers": [],
+      "verifiedAt": "2026-12-12T06:58:42+09:00",
+      "relatedSources": [
+        {
+          "name": "共同書簡の原文",
+          "url": "https://theblockchainassociation.org/api/media/file/Post-Quantum-Joint-Industry-Letter#page=1"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-kioicho-real-estate-security-token-issuance",
       "date": "2026-12-09",
       "title": "三菱UFJ信託・大和証券など、紀尾井町オフィスのデジタル証券341億円を発行",
@@ -921,5 +939,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-11T06:56:55+09:00"
+  "updatedAt": "2026-12-12T06:58:42+09:00"
 }
