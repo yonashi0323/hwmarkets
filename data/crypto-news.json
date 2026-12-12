@@ -3,6 +3,28 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-11-coincheck-pay-usdc-yen-sokujo-in-launch",
+      "date": "2026-12-11",
+      "title": "コインチェックがUSDC決済の提供開始、京都の即成院で賽銭受付",
+      "summary": "コインチェックは12月11日、米ドル連動のステーブルコインUSDCで決済や寄付ができる「Coincheck Pay」の提供を始めました。第1号の京都市の即成院では賽銭の受付に導入。支払う側は外部ウォレットからUSDCを送り、寺院側は日本円で受け取ります。",
+      "category": "市場・取引所",
+      "sourceName": "コインチェック",
+      "sourceUrl": "https://corporate.coincheck.com/press/8ZYvx2sY",
+      "marketNote": "USDCを受取先が保有せずに使える国内事例です。静岡県菊川市とは海外からの災害寄付への活用を検討する協定を結んだ段階で、寄付受付を始めたわけではありません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-13T07:05:04+09:00",
+      "relatedSources": [
+        {
+          "name": "即成院での受付開始",
+          "url": "https://corporate.coincheck.com/press/XX9bjxBZ"
+        },
+        {
+          "name": "菊川市との協定",
+          "url": "https://corporate.coincheck.com/press/yTiGb3uc"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-blockchain-association-post-quantum-industry-letter",
       "date": "2026-12-09",
       "title": "暗号資産関連83組織、耐量子移行計画の策定・公表を共同書簡で表明",
@@ -939,5 +961,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-12T06:58:42+09:00"
+  "updatedAt": "2026-12-13T07:05:04+09:00"
 }
