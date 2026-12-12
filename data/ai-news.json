@@ -1,8 +1,43 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:58:42+09:00",
+  "updatedAt": "2026-12-13T07:05:04+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-11-star-seeds-cec-keihanna-2-64mw-contract",
+      "date": "2026-12-11",
+      "title": "スターシーズ子会社、京阪奈のGPU向け設備2.64MWの利用契約を締結",
+      "summary": "スターシーズは12月11日、子会社のスターシーズデジタルがシーイーシーと正式な設備利用契約を結んだと開示しました。対象は京阪奈データセンターのIT機器向け電力容量2.64MWで、2027年2月から約5年間の契約です。GPUクラウドは同年3月の提供開始を目指します。",
+      "category": "半導体・インフラ",
+      "sourceName": "スターシーズの適時開示（TDnet資料）",
+      "sourceUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595005.pdf",
+      "marketNote": "施設の利用料はサービス開始目標より先の2月から発生する予定です。顧客との契約、GPUの機種・台数、設備投資や資金調達はなお協議・検討中です。",
+      "tickers": [
+        "3083.T",
+        "9692.T"
+      ],
+      "verifiedAt": "2026-12-13T07:05:04+09:00"
+    },
+    {
+      "id": "2026-12-11-hitachi-sakana-sovereign-ai-alliance",
+      "date": "2026-12-11",
+      "title": "日立とSakana AI、国内で運用するAI基盤の研究開発で提携",
+      "summary": "日立製作所とSakana AIは12月11日、国内で機微なデータを扱えるAI基盤とサイバーセキュリティの研究開発で戦略提携を発表しました。両社は、国内で開発・維持されるモデルを使い、業種や業務に合わせたAIの活用を検討します。",
+      "category": "提携・契約",
+      "sourceName": "Sakana AI（共同発表）",
+      "sourceUrl": "https://sakana.ai/hitachi-sakanaai/",
+      "marketNote": "候補の一つである自社開発モデル「Sakana Sawara」は、小規模版を2027年春に公開する予定です。提携発表であり、AI基盤やモデルの提供は始まっていません。",
+      "tickers": [
+        "6501.T"
+      ],
+      "verifiedAt": "2026-12-13T07:05:04+09:00",
+      "relatedSources": [
+        {
+          "name": "日立製作所の発表",
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/12/261211a.pdf"
+        }
+      ]
+    },
     {
       "id": "2026-12-10-hitachi-modular-ai-datacenter-6mw",
       "date": "2026-12-10",
