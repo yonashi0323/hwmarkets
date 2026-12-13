@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T07:05:04+09:00",
+  "updatedAt": "2026-12-14T06:57:57+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
@@ -35,6 +35,26 @@
         {
           "name": "日立製作所の発表",
           "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/12/261211a.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-capitaland-osaka-01-50mw-construction",
+      "date": "2026-12-10",
+      "title": "キャピタランド、大阪北摂で大型データセンターを建設　東京建物も参画",
+      "summary": "シンガポールのキャピタランド・インベストメントは12月9日、大阪北摂でデータセンター「大阪01」の開発に着手したと発表しました。東京建物は10日に事業への参画を公表。施設向けに50MWの電力容量を確保し、2029年下半期の竣工を予定しています。",
+      "category": "半導体・インフラ",
+      "sourceName": "東京建物",
+      "sourceUrl": "https://tatemono.com/news/images/993a03bc0fa362852040756fa4f8e603.pdf",
+      "marketNote": "現地では建設が進み、キャピタランドは入居企業の募集も進めています。50MWは確保した施設側の電力容量で、IT機器の負荷や稼働済みの容量を示す数字ではありません。",
+      "tickers": [
+        "8804.T"
+      ],
+      "verifiedAt": "2026-12-14T06:57:57+09:00",
+      "relatedSources": [
+        {
+          "name": "キャピタランド・インベストメント発表",
+          "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/december/cli_commences_development_of_dc_osaka.html"
         }
       ]
     },
