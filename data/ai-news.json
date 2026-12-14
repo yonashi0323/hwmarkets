@@ -1,8 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T06:57:57+09:00",
+  "updatedAt": "2026-12-15T07:02:26+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-11-aiand-amatuhi-domestic-data-center-expansion",
+      "date": "2026-12-11",
+      "title": "ai&とAMATUHI、青梅周辺のAI向けデータセンターを段階的に拡張",
+      "summary": "ai&とAMATUHIは12月11日、国内のAI推論向けにデータセンターを共同開発していると発表しました。東京都青梅市を中心に、AMATUHIが整備した3拠点が稼働中で、受電容量は計4MW。別の10拠点は開発中で、受電容量は計20MWです。",
+      "category": "半導体・インフラ",
+      "sourceName": "ai&・AMATUHI共同発表",
+      "sourceUrl": "https://www.aiand.com/jp/newsroom/amatuhi-data-centers",
+      "marketNote": "両社は次に100MW規模を目指します。4MWと20MWは受電容量で、GPUが実際に消費する電力や顧客の利用量ではありません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-15T07:02:26+09:00"
+    },
     {
       "id": "2026-12-11-star-seeds-cec-keihanna-2-64mw-contract",
       "date": "2026-12-11",
