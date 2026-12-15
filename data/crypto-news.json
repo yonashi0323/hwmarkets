@@ -3,6 +3,39 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-15-sec-wisdomtree-tokenized-etf-no-action",
+      "date": "2026-12-15",
+      "title": "米SECスタッフ、WisdomTreeのETF持分のトークン化計画にノーアクション回答",
+      "summary": "米SECの投資管理部門スタッフは12月15日、WisdomTree 500 Digital ETFの一部持分をブロックチェーン上のトークンで表し、移転できるようにする計画について、申請書に示された事実と条件のもとで、委員会に執行措置を勧告しないと回答しました。",
+      "category": "規制・政策",
+      "sourceName": "米SEC 投資管理部門",
+      "sourceUrl": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+      "marketNote": "ETF持分の記録・移転方法に関する個別のスタッフ見解で、トークン化ETF全般の承認や、この商品の取引開始を示すものではありません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-16T06:57:25+09:00"
+    },
+    {
+      "id": "2026-12-14-matsuya-ginza-jcb-stablecoin-pilot",
+      "date": "2026-12-14",
+      "title": "松屋銀座の一部売場でUSDC・JPYC決済を実証、JCBが店舗へ精算",
+      "summary": "JCB、デジタルガレージ、キャナルペイメントサービス、松屋は12月14日、松屋銀座の一部売場でUSDCとJPYCを使った店頭決済の実証を開始しました。期間は2027年2月28日まで。JCBが利用者からステーブルコインを受け取り、後日、店舗に法定通貨で支払います。",
+      "category": "市場・取引所",
+      "sourceName": "デジタルガレージ・JCBなどの共同発表",
+      "sourceUrl": "https://www.garage.co.jp/pr/release/20261214/",
+      "marketNote": "買い物客はステーブルコインで払えますが、店舗はコインを直接受け取らず、JCBが精算を担います。全館導入ではなく、利用件数や手数料の削減効果は公表されていません。",
+      "tickers": [
+        "4819.T",
+        "8237.T"
+      ],
+      "verifiedAt": "2026-12-16T06:57:25+09:00",
+      "relatedSources": [
+        {
+          "name": "JCBの発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000001525.000011361.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-hashdex-figment-hype-staking-agreement",
       "date": "2026-12-14",
       "title": "Hashdexの米暗号資産指数ETF、HYPEのステーキングに向けFigmentと契約",
@@ -975,5 +1008,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-15T07:02:26+09:00"
+  "updatedAt": "2026-12-16T06:57:25+09:00"
 }
