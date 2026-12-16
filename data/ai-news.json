@@ -1,8 +1,49 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T07:02:26+09:00",
+  "updatedAt": "2026-12-17T07:02:15+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-16-futaba-ai-data-center-completion",
+      "date": "2026-12-16",
+      "title": "福島・双葉町の分散型AIデータセンターが竣工、GPU稼働は12月末から順次",
+      "summary": "イオレは12月16日、福島県双葉町でJAICグループとデジタルダイナミックの合弁会社が整備したAIデータセンターの竣工式が行われたと発表しました。受電規模は2MWで、GPUサーバーは12月末から順次設置・稼働する予定です。",
+      "category": "半導体・インフラ",
+      "sourceName": "イオレ",
+      "sourceUrl": "https://www.eole.co.jp/news/release/2026/news_post916/",
+      "marketNote": "建屋の竣工とGPUサービスの稼働開始は別です。2MWは受電規模で、GPUが実際に使う電力や稼働率ではありません。",
+      "tickers": [
+        "2334.T",
+        "8518.T"
+      ],
+      "verifiedAt": "2026-12-17T07:02:15+09:00",
+      "relatedSources": [
+        {
+          "name": "イオレの施設概要",
+          "url": "https://ai-infra.eole.co.jp/news/futaba-dc-completion/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-jx-metals-inp-capex-decision",
+      "date": "2026-12-15",
+      "title": "JX金属、光通信用InP基板に1,200億円の投資を決定　2030年に生産能力約10倍へ",
+      "summary": "JX金属は12月15日、AIデータセンターなどの光通信に使うインジウムリン（InP）基板の増産に向け、約1,200億円の設備投資を正式決定しました。6月に示した投資方針の上限に当たり、既発表分を含むInP投資の累計は約1,500億円。2030年時点で2025年度の約10倍の生産能力を目指します。",
+      "category": "半導体・インフラ",
+      "sourceName": "JX金属（適時開示）",
+      "sourceUrl": "https://contents.xj-storage.jp/xcontents/AS82809/67be0552/02f7/4560/a05f/8841e8df9284/140120261215597017.pdf",
+      "marketNote": "今回の設備は2028年度から段階稼働し、業績への寄与も同年度からの見込みです。同社は主要顧客との中長期の供給条件の協議が進んだとしていますが、この開示に締結済みの契約や受注量の記載はありません。",
+      "tickers": [
+        "5016.T"
+      ],
+      "verifiedAt": "2026-12-17T07:02:15+09:00",
+      "relatedSources": [
+        {
+          "name": "JX金属の6月の投資方針",
+          "url": "https://www.jx-nmm.com/newsrelease/2026/20260616_01.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-aiand-amatuhi-domestic-data-center-expansion",
       "date": "2026-12-11",
