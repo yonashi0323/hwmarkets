@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T07:02:15+09:00",
+  "updatedAt": "2026-12-18T07:01:29+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
@@ -25,6 +25,20 @@
       ]
     },
     {
+      "id": "2026-12-16-samsung-texas-133b-expansion",
+      "date": "2026-12-16",
+      "title": "サムスン、米テキサスの半導体投資計画を最大1,330億ドルに拡大",
+      "summary": "サムスン電子は米テキサス州オースティンとテイラーの半導体投資計画を最大1,330億ドルに拡大すると発表しました。うち約750億ドルをテイラーの追加3工場に充て、2nm以下のロジック半導体などを計画しています。",
+      "category": "半導体・インフラ",
+      "sourceName": "Samsung Semiconductor",
+      "sourceUrl": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/",
+      "marketNote": "1,330億ドルは既発表分を含む計画の上限です。同社は既存のテイラー第1工場で2027年に量産、第2工場で2030年に生産開始を目指しており、追加3工場が稼働したわけではありません。",
+      "tickers": [
+        "005930.KS"
+      ],
+      "verifiedAt": "2026-12-18T07:01:29+09:00"
+    },
+    {
       "id": "2026-12-15-jx-metals-inp-capex-decision",
       "date": "2026-12-15",
       "title": "JX金属、光通信用InP基板に1,200億円の投資を決定　2030年に生産能力約10倍へ",
@@ -43,6 +57,21 @@
           "url": "https://www.jx-nmm.com/newsrelease/2026/20260616_01.html"
         }
       ]
+    },
+    {
+      "id": "2026-12-15-renesas-sharp-kameyama-plant-acquisition",
+      "date": "2026-12-15",
+      "title": "ルネサス、シャープ亀山第2工場を850億円で取得へ　パワー半導体の一貫生産拠点に",
+      "summary": "ルネサスとシャープは12月15日、三重県の亀山第2工場の土地・建物・付帯設備を850億円で売買する契約を締結しました。譲渡は2027年4月9日予定。ルネサスは旧液晶工場の建屋を活用し、300mmウエハーで前工程から後工程までを担うパワー半導体の生産ラインを計画しています。",
+      "category": "半導体・インフラ",
+      "sourceName": "ルネサス・シャープ共同発表",
+      "sourceUrl": "https://www.renesas.com/ja/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring",
+      "marketNote": "AIデータセンターの電力変換需要を見据えた投資です。850億円は不動産などの取得額で、改修・装置費を含む総額ではありません。量産開始時期や顧客の受注は今回の発表に記載されていません。",
+      "tickers": [
+        "6723.T",
+        "6753.T"
+      ],
+      "verifiedAt": "2026-12-18T07:01:29+09:00"
     },
     {
       "id": "2026-12-11-aiand-amatuhi-domestic-data-center-expansion",
