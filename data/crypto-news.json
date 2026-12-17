@@ -3,6 +3,30 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-16-bittensor-v508-pool-tao-burn",
+      "date": "2026-12-16",
+      "title": "Bittensorのv508が本番適用、財団はTAOを日量約1,000枚焼却と説明",
+      "summary": "Bittensorのメインネットは12月16日（UTC）にv508へ更新されました。OpenTensor財団は、サブネットの流動性プールからTAOと各サブネットのトークン（α）を同率で取り除く仕組みが稼働し、日量約1,000 TAOの焼却により、供給の純増が約3,600枚から約2,600枚になったと説明しました。",
+      "category": "プロトコル・技術",
+      "sourceName": "Bittensor v508公式リリースノート",
+      "sourceUrl": "https://www.bittensor.com/releases/v508-upgrade",
+      "marketNote": "日量は財団の説明時点の概算で、固定値ではありません。焼却はプールから行われ、利用者の残高を直接減らすものではありません。取り除く時点の交換比率は変わりませんが、プールが小さくなると同じ規模の取引で価格が動きやすくなります。",
+      "tickers": [
+        "TAO"
+      ],
+      "verifiedAt": "2026-12-18T07:01:29+09:00",
+      "relatedSources": [
+        {
+          "name": "OpenTensor財団の説明",
+          "url": "https://x.com/opentensor/status/2133332008101392398"
+        },
+        {
+          "name": "メインネット適用記録",
+          "url": "https://bittensor.ai/explorer/runtime/508"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-sec-wisdomtree-tokenized-etf-no-action",
       "date": "2026-12-15",
       "title": "米SECスタッフ、WisdomTreeのETF持分のトークン化計画にノーアクション回答",
@@ -1020,5 +1044,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-17T07:02:15+09:00"
+  "updatedAt": "2026-12-18T07:01:29+09:00"
 }
