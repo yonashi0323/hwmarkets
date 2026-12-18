@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T07:01:29+09:00",
+  "updatedAt": "2026-12-19T06:56:14+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
@@ -37,6 +37,26 @@
         "005930.KS"
       ],
       "verifiedAt": "2026-12-18T07:01:29+09:00"
+    },
+    {
+      "id": "2026-12-16-yuanjie-high-power-laser-chip-order",
+      "date": "2026-12-16",
+      "title": "中国・源杰科技、高出力レーザーチップを約17.8億元受注　11月分と計約35.2億元",
+      "summary": "中国の光半導体メーカー源杰科技は12月16日付の開示で、高出力レーザーチップの購入注文を約17.8億元（人民元、税抜き）受けたと発表しました。11月に別の顧客から受けた17.44億元の注文を含めると、2件で約35.24億元です。",
+      "category": "半導体・インフラ",
+      "sourceName": "源杰科技の企業開示",
+      "sourceUrl": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12763048&stockid=688498",
+      "marketNote": "光通信部品の実際の受注を示す材料ですが、売上計上済みではありません。顧客名・最終用途・基板の調達先は非公表で、JX金属など個別の材料メーカーへの発注は確認できません。",
+      "tickers": [
+        "688498.SS"
+      ],
+      "verifiedAt": "2026-12-19T06:56:14+09:00",
+      "relatedSources": [
+        {
+          "name": "源杰科技の11月受注開示",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671575.PDF"
+        }
+      ]
     },
     {
       "id": "2026-12-15-jx-metals-inp-capex-decision",
