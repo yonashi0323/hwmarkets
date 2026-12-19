@@ -3,6 +3,31 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-18-circle-native-usdc-canton",
+      "date": "2026-12-18",
+      "title": "CantonでCircle発行のネイティブUSDCが利用可能に",
+      "summary": "Canton Networkは12月18日、Circleが直接発行するUSDCがメインネットで利用可能になったと発表しました。Circleの公式文書も本番ネットワーク上のUSDCの仕様を掲載しています。",
+      "category": "市場・取引所",
+      "sourceName": "Circle公式ドキュメント",
+      "sourceUrl": "https://developers.circle.com/stablecoins/canton-registry",
+      "marketNote": "今回のUSDCは、従来のxReserveを使ったUSDC担保型のUSDCxとは別です。決済に使える選択肢が増えたことを示すもので、機関の利用量や既存資産からの移行を示すものではありません。",
+      "tickers": [
+        "USDC",
+        "CRCL"
+      ],
+      "verifiedAt": "2026-12-20T07:04:58+09:00",
+      "relatedSources": [
+        {
+          "name": "CircleのUSDC対応チェーン",
+          "url": "https://www.circle.com/usdc"
+        },
+        {
+          "name": "CircleのUSDCx発表（2025年）",
+          "url": "https://www.circle.com/blog/usdcx-on-canton-now-available-via-circle-xreserve"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-bittensor-post-quantum-consensus-keys",
       "date": "2026-12-17",
       "title": "Bittensor、ブロック生成と取引の確定に耐量子署名を採用",
@@ -1058,5 +1083,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-19T06:56:14+09:00"
+  "updatedAt": "2026-12-20T07:04:58+09:00"
 }
