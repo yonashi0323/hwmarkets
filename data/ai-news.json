@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:56:14+09:00",
+  "updatedAt": "2026-12-20T07:04:58+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-18-kioxia-toshiba-philippines-ssd-assembly-acquisition",
+      "date": "2026-12-18",
+      "title": "キオクシア、東芝フィリピンのSSD組み立て事業取得へ",
+      "summary": "キオクシアは12月18日、東芝情報機器フィリピン社からSSD生産事業を切り出す新会社の全株式を取得する契約を締結したと発表しました。従来委託してきたデータセンター・企業向けSSDの組み立て拠点を傘下に置く計画で、必要な手続きを経て2027年11月に取得する予定です。",
+      "category": "半導体・インフラ",
+      "sourceName": "キオクシア",
+      "sourceUrl": "https://www.kioxia.com/ja-jp/about/news/2026/20261218-1.html",
+      "marketNote": "対象はSSDの組み立て事業で、NANDの新工場建設ではありません。キオクシアは連結業績への影響を軽微としています。",
+      "tickers": [
+        "285A.T"
+      ],
+      "verifiedAt": "2026-12-20T07:04:58+09:00"
+    },
+    {
+      "id": "2026-12-18-openai-gpt-live-1-2-video",
+      "date": "2026-12-18",
+      "title": "OpenAI、会話中に映像を処理するGPT-Live-1.2を提供",
+      "summary": "OpenAIは12月18日、話を聞きながら音声で応答し、同時に映像も処理できるGPT-Live-1.2を発表しました。対象の有料プランではiOS・Android版ChatGPTの音声会話でカメラ映像や画面を共有でき、APIにもリアルタイムの映像処理が加わりました。",
+      "category": "AIモデル",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "marketNote": "映像を見ながらの操作案内に使えますが、OpenAIは小さい文字や素早い動きを見誤る場合があるとしています。無料・Go向けの標準音声モデルは別のQuip版です。",
+      "tickers": [],
+      "verifiedAt": "2026-12-20T07:04:58+09:00"
+    },
     {
       "id": "2026-12-16-futaba-ai-data-center-completion",
       "date": "2026-12-16",
