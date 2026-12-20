@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T07:04:58+09:00",
+  "updatedAt": "2026-12-21T06:57:25+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
@@ -28,6 +28,38 @@
       "marketNote": "映像を見ながらの操作案内に使えますが、OpenAIは小さい文字や素早い動きを見誤る場合があるとしています。無料・Go向けの標準音声モデルは別のQuip版です。",
       "tickers": [],
       "verifiedAt": "2026-12-20T07:04:58+09:00"
+    },
+    {
+      "id": "2026-12-17-japan-data-center-siting-action-plan",
+      "date": "2026-12-17",
+      "title": "政府、データセンター立地計画を決定　電力に余裕のある地域へ誘導",
+      "summary": "関係省庁の連絡会議は12月17日、電力を確保しやすい地域への立地誘導と地域共生を進める計画を決定しました。騒音などに配慮するための指針は2027年半ばの公表を目指します。東京電力パワーグリッドは別途、大口需要家の未利用容量の開放や費用精算に関する約款変更を申請しており、認可を経て2027年4月に実施する予定です。",
+      "category": "半導体・インフラ",
+      "sourceName": "内閣官房",
+      "sourceUrl": "https://www.cas.go.jp/jp/seisaku/datacenter_ricchi/pdf/20261217_kaigikettei_gaiyo.pdf#page=1",
+      "marketNote": "東電PGの申請では、最終契約電力が30MW以上の需要家が対象で、容量の開放と費用精算には別々の条件があります。受電容量を確保したという発表だけでは、通電やGPUの稼働、顧客の利用は確認できません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-21T06:57:25+09:00",
+      "relatedSources": [
+        {
+          "name": "東京電力パワーグリッドの約款改定概要",
+          "url": "https://www.tepco.co.jp/pg/consignment/workshop/information/info_workshop/pdf/261216_notice2.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-micron-fy2027-q1-record-revenue",
+      "date": "2026-12-17",
+      "title": "米マイクロン、四半期売上高が過去最高の636億ドル",
+      "summary": "米マイクロンは12月17日、2027年度第1四半期（12月3日終了）の売上高が636億1,300万ドルと、前年同期の136億4,300万ドルの約4.7倍になったと発表しました。クラウドメモリー部門とデータセンター向けの主要部門を合わせた売上高は418億100万ドルで、全社の約66%を占めました。",
+      "category": "半導体・インフラ",
+      "sourceName": "Micron Technology決算発表",
+      "sourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "marketNote": "次の四半期の売上高見通しは680億ドル（上下15億ドル）です。クラウドとデータセンター2部門の合計は、HBM単独の売上高ではありません。",
+      "tickers": [
+        "MU"
+      ],
+      "verifiedAt": "2026-12-21T06:57:25+09:00"
     },
     {
       "id": "2026-12-16-futaba-ai-data-center-completion",
