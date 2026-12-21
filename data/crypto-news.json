@@ -3,6 +3,21 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-21-ice-futures-us-usdc-customer-margin-rule",
+      "date": "2026-12-21",
+      "title": "ICE Futures U.S.、指定先物の顧客証拠金にUSDCを追加",
+      "summary": "ICE Futures U.S.は、指定された先物の証拠金として会員業者が顧客からUSDCを受け入れられるよう取引所規則を改めました。規制当局への提出資料では12月21日が発効日で、当初は暗号資産先物が対象です。",
+      "category": "市場・取引所",
+      "sourceName": "ICE Futures U.S.の規則提出資料",
+      "sourceUrl": "https://www.ice.com/publicdocs/regulatory_filings/26-172_Amendmwnts_to_Rule_5.03%28j%29.pdf",
+      "marketNote": "全商品や全会員に一律で広がるわけではありません。受け入れる会員業者には規制監督下の保管先での分別管理が求められ、証拠金の評価額にも割引が適用されます。実際の預入額や利用業者数は公表されていません。",
+      "tickers": [
+        "ICE",
+        "USDC"
+      ],
+      "verifiedAt": "2026-12-22T06:57:05+09:00"
+    },
+    {
       "id": "2026-12-18-circle-native-usdc-canton",
       "date": "2026-12-18",
       "title": "CantonでCircle発行のネイティブUSDCが利用可能に",
@@ -1083,5 +1098,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-20T07:04:58+09:00"
+  "updatedAt": "2026-12-22T06:57:05+09:00"
 }
