@@ -1,8 +1,50 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T06:57:25+09:00",
+  "updatedAt": "2026-12-22T06:57:05+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-21-us-congress-ai-chip-export-controls-s6088",
+      "date": "2026-12-21",
+      "title": "米下院、先端半導体の輸出規制を強化する法案を可決",
+      "summary": "米下院は12月21日、先端半導体の輸出管理を強化する法案（S.6088）を可決しました。法案は、対象となる集積回路の輸出・再輸出や現地での移転に許可を求める内容です。上院も先に同法案を可決しています。",
+      "category": "半導体・インフラ",
+      "sourceName": "米下院議事記録",
+      "sourceUrl": "https://clerk.house.gov/Home/ViewFloorActions",
+      "marketNote": "上下両院を通過した段階で、今回の可決だけで新しい規制が発効したわけではありません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-22T06:57:05+09:00",
+      "relatedSources": [
+        {
+          "name": "米上院議事記録",
+          "url": "https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-fukui-takahama-ai-data-center-groundbreaking",
+      "date": "2026-12-21",
+      "title": "福井・高浜町でAIデータセンターの起工式、排熱を農業に活用へ",
+      "summary": "福井県高浜町で12月21日、NINと福井和郷が整備するコンテナ型AIデータセンターの起工式が開かれました。NINが公表した総投資額は約216億円で、NVIDIAのB300 GPUを最大768基導入し、排熱をトマト栽培施設の暖房などに使う計画です。",
+      "category": "半導体・インフラ",
+      "sourceName": "NIN（事業計画）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000005.000186410.html",
+      "marketNote": "216億円は計画上の総投資額で、補助金の額ではありません。起工式はGPUの稼働開始や排熱利用の実績を示すものではありません。",
+      "tickers": [
+        "NVDA"
+      ],
+      "verifiedAt": "2026-12-22T06:57:05+09:00",
+      "relatedSources": [
+        {
+          "name": "福井放送（起工式の報道）",
+          "url": "https://tver.jp/episodes/epq2iwvgb2"
+        },
+        {
+          "name": "NINの高浜町DC事業ページ",
+          "url": "https://nin-nin.co.jp/project/takahama-dc/"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-kioxia-toshiba-philippines-ssd-assembly-acquisition",
       "date": "2026-12-18",
@@ -113,6 +155,27 @@
         {
           "name": "源杰科技の11月受注開示",
           "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671575.PDF"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-stmicro-aws-inp-laser-supply-deal",
+      "date": "2026-12-16",
+      "title": "STマイクロ、AWS向けInPレーザーで複数年の供給契約",
+      "summary": "STマイクロエレクトロニクスは12月16日、AWSのAIデータセンター向けに、光接続に使うリン化インジウム（InP）の連続波レーザーを開発・供給する契約を発表しました。同社は複数年で数十億ドル規模と説明し、AWSに付与した新株取得権の大部分は対象製品への支払いに連動します。",
+      "category": "半導体・インフラ",
+      "sourceName": "STMicroelectronicsのSEC提出資料",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001106/ss7174419_6k-2.htm",
+      "marketNote": "AWSという買い手が明示された光部品の契約ですが、出荷時期や最低購入額、InP基板の調達先は開示されていません。JX金属など基板メーカーへの発注を示すものではありません。",
+      "tickers": [
+        "STM",
+        "AMZN"
+      ],
+      "verifiedAt": "2026-12-22T06:57:05+09:00",
+      "relatedSources": [
+        {
+          "name": "新株取得権の契約書",
+          "url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001106/ss7174419_ex0401.htm"
         }
       ]
     },
