@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T06:57:05+09:00",
+  "updatedAt": "2026-12-23T07:05:10+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
@@ -44,6 +44,18 @@
           "url": "https://nin-nin.co.jp/project/takahama-dc/"
         }
       ]
+    },
+    {
+      "id": "2026-12-21-openai-voyager-gpt-ada-preview",
+      "date": "2026-12-21",
+      "title": "OpenAI、企業・研究機関との共同開発プログラムVoyagerを発表",
+      "summary": "OpenAIは12月21日、先端AIの機能を一部の企業・研究機関に提供し、共同で用途を開発するVoyagerを発表しました。最初の対象モデルはGPT-Adaで、半導体設計、ソフトウェアの最適化、3D制作などの活用例を示しています。",
+      "category": "AIモデル",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/voyager/",
+      "marketNote": "対象パートナー向けの限定提供で、利用方法はCodex、APIなどが想定されています。一般ユーザー向けのGPT-Adaの提供開始ではありません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-23T07:05:10+09:00"
     },
     {
       "id": "2026-12-18-kioxia-toshiba-philippines-ssd-assembly-acquisition",
