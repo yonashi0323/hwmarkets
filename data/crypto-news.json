@@ -18,6 +18,41 @@
       "verifiedAt": "2026-12-22T06:57:05+09:00"
     },
     {
+      "id": "2026-12-21-mercoin-zipang-coin-trading",
+      "date": "2026-12-21",
+      "title": "メルカリで金価格に連動する暗号資産ZPGの取引が可能に",
+      "summary": "メルカリ子会社のメルコインは12月21日、金価格への連動を目指すジパングコイン（ZPG）の取引をアプリ内で開始しました。メルコインが仲介し、コインチェックを取引相手とする連携口座を通じ、売上金などを使って1円から取引できます。",
+      "category": "市場・取引所",
+      "sourceName": "メルカリ公式発表",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000000608.000026386.html",
+      "marketNote": "ZPGは三井物産デジタルコモディティーズが発行する暗号資産であり、金の現物を直接購入するサービスとは異なります。元本保証はなく、売買価格にはスプレッドが含まれます。連携口座の申込みなどが必要です。",
+      "tickers": [
+        "4385.T",
+        "ZPG"
+      ],
+      "verifiedAt": "2026-12-23T07:05:10+09:00",
+      "relatedSources": [
+        {
+          "name": "メルカリの取扱銘柄一覧",
+          "url": "https://help.jp.mercari.com/guide/articles/2036/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-moonpay-stablecoin-visa-card-program",
+      "date": "2026-12-21",
+      "title": "MoonPay、企業向けにステーブルコイン連動Visaカードの基盤を提供",
+      "summary": "MoonPayは12月21日、ウォレットや送金事業者などがステーブルコインを原資とするVisaカードを提供できる企業向けサービスMoonPay Cardsを発表しました。米国ではLead Bankが銀行サービスを担い、Flutterwave、Mesh Paymentsなどが導入パートナーに挙がっています。",
+      "category": "市場・取引所",
+      "sourceName": "MoonPay",
+      "sourceUrl": "https://www.moonpay.com/newsroom/moonpay-cards-stablecoin-card",
+      "marketNote": "対応市場の企業向けサービスであり、すべての提携先でカードが利用開始したわけではありません。既存のカード網と銀行を介する仕組みで、カード決済額や利用者数は開示されていません。",
+      "tickers": [
+        "V"
+      ],
+      "verifiedAt": "2026-12-23T07:05:10+09:00"
+    },
+    {
       "id": "2026-12-18-circle-native-usdc-canton",
       "date": "2026-12-18",
       "title": "CantonでCircle発行のネイティブUSDCが利用可能に",
@@ -1098,5 +1133,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-22T06:57:05+09:00"
+  "updatedAt": "2026-12-23T07:05:10+09:00"
 }
