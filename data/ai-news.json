@@ -1,8 +1,30 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T07:05:10+09:00",
+  "updatedAt": "2026-12-24T06:58:20+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-22-marvell-lumentum-definitive-merger-proxy",
+      "date": "2026-12-22",
+      "title": "マーベルのルメンタム買収、株主投票は米時間2月9日",
+      "summary": "マーベルとルメンタムは12月22日付の株主向け資料で、買収に関する臨時株主総会を2027年2月9日（米西海岸時間、日本時間10日午前3時）に開催するとしました。ルメンタムのInPレーザーなどの光技術と、マーベルの半導体設計・実装技術を組み合わせる狙いがあります。",
+      "category": "半導体・インフラ",
+      "sourceName": "ルメンタムのSEC提出資料",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000110465926140133/tm2632407-1_defm14a.htm",
+      "marketNote": "11月発表の買収案件であり、今回の資料提出は買収承認・完了ではありません。両社は株主・当局の承認などを条件に2027年末までの完了を目指しています。なおルメンタムは7月にAXTとのInP基板供給・生産枠確保契約も公表しており、光技術の統合と外部基板の調達は両立し得ます。",
+      "tickers": [
+        "MRVL",
+        "LITE",
+        "AXTI"
+      ],
+      "verifiedAt": "2026-12-24T06:58:20+09:00",
+      "relatedSources": [
+        {
+          "name": "AXTの7月29日付供給契約発表",
+          "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926024883/ex_993544.htm"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-us-congress-ai-chip-export-controls-s6088",
       "date": "2026-12-21",
