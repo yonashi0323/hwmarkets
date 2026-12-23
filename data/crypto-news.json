@@ -3,6 +3,38 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-23-bitpoint-vctrade-service-integration-completed",
+      "date": "2026-12-23",
+      "title": "BITPOINTサービス終了、SBI VCトレードに口座・資産の移管完了",
+      "summary": "SBI VCトレードは12月23日13時にBITPOINTサービスが終了し、同サービスの顧客口座と預かり資産をVCTRADEへ移管し終えたと案内しました。今後、取引や入出金などはVCTRADE側を利用することになります。",
+      "category": "市場・取引所",
+      "sourceName": "SBI VCトレード",
+      "sourceUrl": "https://www.sbivc.co.jp/bpj_vct",
+      "marketNote": "旧BITPOINTの入庫アドレスに11月30日13時以降送った暗号資産は旧口座に反映されないと同社は注意喚起しています。移管後の手続きは公式サイト・公式アプリで確認してください。",
+      "tickers": [
+        "8473.T"
+      ],
+      "verifiedAt": "2026-12-24T06:58:20+09:00",
+      "relatedSources": [
+        {
+          "name": "12月22日のサービス終了案内",
+          "url": "https://www.sbivc.co.jp/newsview/y-lpmkm6e"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-vaneck-tokenized-government-money-market-vltxx",
+      "date": "2026-12-22",
+      "title": "VanEck、米国政府系短期金融ファンドをトークン化",
+      "summary": "VanEckは12月22日、Superstateと組んで米国の政府系マネー・マーケット・ファンドVLTXXの提供を開始しました。現金、米国政府証券などに投資するファンドの持分をVAULTトークンとしてブロックチェーン上で管理でき、ステーブルコイン発行者や決済事業者などを想定しています。",
+      "category": "市場・取引所",
+      "sourceName": "VanEck",
+      "sourceUrl": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge/",
+      "marketNote": "VAULTはファンド持分を表すトークンで、ステーブルコイン自体ではありません。元本は保証されず、発行者が準備資産として使えるかは規制上の適格性を個別に確認する必要があります。",
+      "tickers": [],
+      "verifiedAt": "2026-12-24T06:58:20+09:00"
+    },
+    {
       "id": "2026-12-21-ice-futures-us-usdc-customer-margin-rule",
       "date": "2026-12-21",
       "title": "ICE Futures U.S.、指定先物の顧客証拠金にUSDCを追加",
@@ -1133,5 +1165,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-23T07:05:10+09:00"
+  "updatedAt": "2026-12-24T06:58:20+09:00"
 }
