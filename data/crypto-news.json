@@ -23,6 +23,50 @@
       ]
     },
     {
+      "id": "2026-12-23-am-one-ondo-etf-tokenization-mou",
+      "date": "2026-12-23",
+      "title": "アセットマネジメントOne、Ondoと国内ETFのトークン化を検討",
+      "summary": "アセットマネジメントOneは12月23日、Ondo Financeとの協業に関する覚書を締結したと発表しました。同社が運用するETFなどを対象に、公開型ブロックチェーンで扱える形にデジタル化し、日本の資本市場へのアクセス手段を広げることを検討します。",
+      "category": "市場・取引所",
+      "sourceName": "アセットマネジメントOne",
+      "sourceUrl": "https://www.am-one.co.jp/company/newsroom/news/535.html",
+      "marketNote": "現在のOndoの取引プラットフォームは日本・米国居住者が利用対象外です。今回の取り組みも両国以外の居住者向けで、具体的な対象ETFや開始時期、ONDOトークンへの需要は公表されていません。",
+      "tickers": [
+        "ONDO"
+      ],
+      "verifiedAt": "2026-12-25T06:58:52+09:00"
+    },
+    {
+      "id": "2026-12-23-tfx-crypto-derivatives-mou",
+      "date": "2026-12-23",
+      "title": "東京金融取引所など3社、暗号資産デリバティブの商品化を共同検討",
+      "summary": "東京金融取引所、N.Avenue、日鉄ソリューションズは12月23日、暗号資産の先物などの商品化や取引市場の創設に向けた共同検討について基本合意したと発表しました。N.Avenueと日鉄ソリューションズが開発したBTC・ETHの円建て価格指数は、2027年2月から金融機関や情報ベンダーに配信する予定です。",
+      "category": "市場・取引所",
+      "sourceName": "東京金融取引所",
+      "sourceUrl": "https://www.tfx.co.jp/newsfile/article/20261223-10",
+      "marketNote": "取引所での暗号資産デリバティブ上場や国内暗号資産ETFの組成には、当局の認可・関係法令の改正などが前提となります。上場・取引開始が決まったわけではありません。",
+      "tickers": [
+        "BTC",
+        "ETH",
+        "2327.T"
+      ],
+      "verifiedAt": "2026-12-25T06:58:52+09:00"
+    },
+    {
+      "id": "2026-12-23-jpyc-series-b-extension-6-6-billion-yen",
+      "date": "2026-12-23",
+      "title": "JPYC、追加資金調達でシリーズBの累計は約66億円に",
+      "summary": "円建てステーブルコインを発行するJPYC株式会社は12月23日、ペガサス・テック・ベンチャーズからシリーズBの追加出資を受けたと発表しました。これにより同ラウンドの累計調達額は約66億円となり、金融機関や決済事業者などとの連携拡大に活用する方針です。",
+      "category": "市場・取引所",
+      "sourceName": "JPYC株式会社",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000000337.000054018.html",
+      "marketNote": "66億円はシリーズB全体の累計であり、今回だけの調達額ではありません。同社が説明するJPYCの累計発行額130億円超も現在の流通残高や決済取扱高とは異なります。",
+      "tickers": [
+        "JPYC"
+      ],
+      "verifiedAt": "2026-12-25T06:58:52+09:00"
+    },
+    {
       "id": "2026-12-22-vaneck-tokenized-government-money-market-vltxx",
       "date": "2026-12-22",
       "title": "VanEck、米国政府系短期金融ファンドをトークン化",
@@ -1165,5 +1209,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-24T06:58:20+09:00"
+  "updatedAt": "2026-12-25T06:58:52+09:00"
 }
