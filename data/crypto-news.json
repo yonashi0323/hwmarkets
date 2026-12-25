@@ -3,6 +3,27 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-25-jpysc-public-chain-withdrawals-january",
+      "date": "2026-12-25",
+      "title": "SBI、円建てステーブルコインJPYSCの外部送金を1月6日開始へ",
+      "summary": "SBIグループとStartaleは12月25日、信託型の円建てステーブルコインJPYSCについて、2027年1月6日の定期メンテナンス終了後（16時ごろ予定）からSBI VCトレードで外部ウォレットとの入出庫に対応すると発表しました。当初の対応チェーンはEthereumのみ。同社によると12月24日時点の発行残高はレンディングを含め325億円です。",
+      "category": "市場・取引所",
+      "sourceName": "SBIホールディングス",
+      "sourceUrl": "https://www.sbigroup.co.jp/news/pdf/2026/1225_b.pdf#page=1",
+      "marketNote": "6月から取引所内で提供されていたJPYSCの流通範囲を広げる計画です。12月25日の税制改正大綱の閣議決定を受けた発表で、現時点で外部送金が始まったわけではありません。出庫時の審査や所要時間にも注意が必要です。",
+      "tickers": [
+        "8473.T",
+        "ETH"
+      ],
+      "verifiedAt": "2026-12-26T06:58:11+09:00",
+      "relatedSources": [
+        {
+          "name": "財務省・令和9年度税制改正の大綱",
+          "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/20261225taikou.pdf#page=3"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-bitpoint-vctrade-service-integration-completed",
       "date": "2026-12-23",
       "title": "BITPOINTサービス終了、SBI VCトレードに口座・資産の移管完了",
@@ -1209,5 +1230,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-25T06:58:52+09:00"
+  "updatedAt": "2026-12-26T06:58:11+09:00"
 }
