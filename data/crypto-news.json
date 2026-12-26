@@ -24,6 +24,21 @@
       ]
     },
     {
+      "id": "2026-12-25-jpysc-construction-machinery-settlement-poc",
+      "date": "2026-12-25",
+      "title": "昭和リースなど、JPYSCで中古建設機械1,300万円の実取引を検証",
+      "summary": "昭和リース、子会社のトーザイ貿易、SBI Solana Globalは12月25日、円建てステーブルコインJPYSCで中古建設機械の売買代金を決済し、Solana上の引渡記録NFTを移転する実証を完了したと発表しました。12月16日に3台、総額1,300万円の実取引で一連の手続きを検証しました。",
+      "category": "市場・取引所",
+      "sourceName": "昭和リース・トーザイ貿易・SBI Solana Global",
+      "sourceUrl": "https://corp.sbishinseibank.co.jp/ja/news/news/20261225a/main/01/link/261225_sl_tz_jpysc_j.pdf#page=1",
+      "marketNote": "JPYSCはSBI VCトレード内の口座間振替で、Solana上でのJPYSC決済ではありません。NFTの移転自体で法的な所有権が移るわけではなく、代金決済と権利移転の同時実行や国際取引への応用は今後の検討事項です。",
+      "tickers": [
+        "8473.T",
+        "SOL"
+      ],
+      "verifiedAt": "2026-12-27T07:06:22+09:00"
+    },
+    {
       "id": "2026-12-23-bitpoint-vctrade-service-integration-completed",
       "date": "2026-12-23",
       "title": "BITPOINTサービス終了、SBI VCトレードに口座・資産の移管完了",
@@ -1230,5 +1245,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-26T06:58:11+09:00"
+  "updatedAt": "2026-12-27T07:06:22+09:00"
 }
