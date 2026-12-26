@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T06:58:11+09:00",
+  "updatedAt": "2026-12-27T07:06:22+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
@@ -32,6 +32,28 @@
         {
           "name": "9月の装置初出荷発表",
           "url": "https://elephantech.com/news/press_release_20260918/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-digital-dynamic-akita-aidc-siting",
+      "date": "2026-12-24",
+      "title": "秋田・大仙市のAIデータセンターへ立地協定、第1期90億円を計画",
+      "summary": "デジタルダイナミックは12月24日、秋田県と大仙市との間で、大曲企業団地にAIデータセンターを整備する立地協定を23日に締結したと発表しました。第1期はGPUサーバーを含む約90億円の投資、約2MWの受電容量を計画し、2028年の開設を目指します。",
+      "category": "半導体・インフラ",
+      "sourceName": "デジタルダイナミック",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000000037.000160865.html",
+      "marketNote": "地方への計算基盤分散の一例です。最大20MWへの拡張も構想していますが、需要や電力供給の条件次第であり、受電容量の確保や稼働、顧客の利用契約を示すものではありません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-27T07:06:22+09:00",
+      "relatedSources": [
+        {
+          "name": "大仙市の立地協定発表",
+          "url": "https://www.city.daisen.lg.jp/archive/p20261223164806"
+        },
+        {
+          "name": "Gisiumの開発計画発表",
+          "url": "https://prtimes.com/main/html/rd/p/000000005.000191363.html"
         }
       ]
     },
