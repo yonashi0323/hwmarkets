@@ -1,8 +1,30 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:06:22+09:00",
+  "updatedAt": "2026-12-28T07:06:10+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-25-minamitorishima-rare-earth-budget-plan",
+      "date": "2026-12-25",
+      "title": "南鳥島レアアース泥開発、2027年度予算案に205億円　2031年度の生産開始を目指す",
+      "summary": "政府は12月25日、成長戦略実行計画と2027年度予算政府案を閣議決定しました。先端産業の材料供給に関わる南鳥島周辺のレアアース泥開発に205億円を計上し、2027～31年度の支出を3,702億円と見込んでいます。2030年度までに採掘・減容・輸送などの実証を行い、翌年度に商用利用できる形での生産開始を目指します。",
+      "category": "規制・政策",
+      "sourceName": "内閣官房・日本成長戦略実行計画",
+      "sourceUrl": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs_plan2026.pdf#page=75",
+      "marketNote": "5年間の金額は支出見込みで、予算成立や個別企業への発注を示すものではありません。JAMSTECは2027年2月から採鉱・輸送・処理の試験を計画し、2028年3月までに経済性を含む産業化の評価を予定しています。採算性はまだ確定していません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-28T07:06:10+09:00",
+      "relatedSources": [
+        {
+          "name": "財務省・2027年度予算案",
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/11.pdf#page=12"
+        },
+        {
+          "name": "JAMSTEC・試験結果と今後の予定",
+          "url": "https://www.jamstec.go.jp/j/about/press_release/20260724/"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-renesas-atom-humanoid-semiconductor-mou",
       "date": "2026-12-24",
@@ -56,6 +78,21 @@
           "url": "https://prtimes.com/main/html/rd/p/000000005.000191363.html"
         }
       ]
+    },
+    {
+      "id": "2026-12-24-tokai-1finity-tokyo-osaka-optical-backbone",
+      "date": "2026-12-24",
+      "title": "TOKAI COM、1FINITYの光伝送装置で東京・大阪間の400G専用線提供を開始",
+      "summary": "TOKAIコミュニケーションズは12月24日、富士通グループの1FINITY製光伝送装置を用いた東京・大阪間の基幹光ネットワークを構築し、400G Ethernet専用線サービスを開始したと発表しました。AI・クラウドのデータ通信を支えるもので、基幹網は24Tbps級の通信容量に対応します。",
+      "category": "半導体・インフラ",
+      "sourceName": "TOKAIコミュニケーションズ",
+      "sourceUrl": "https://www.cloudsolution.tokai-com.co.jp/news/newsrelease/2026/1224-673.html",
+      "marketNote": "光通信装置の実際の導入とサービス開始を示す事例です。利用者の契約状況や稼働率、装置内部の光部品の調達先は発表されていません。",
+      "tickers": [
+        "3167.T",
+        "6702.T"
+      ],
+      "verifiedAt": "2026-12-28T07:06:10+09:00"
     },
     {
       "id": "2026-12-23-yuanjie-third-high-power-laser-chip-order",
