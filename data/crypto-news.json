@@ -39,6 +39,20 @@
       "verifiedAt": "2026-12-27T07:06:22+09:00"
     },
     {
+      "id": "2026-12-25-sbi-vietnam-vixex-mou",
+      "date": "2026-12-25",
+      "title": "SBI、ベトナムの暗号資産取引所準備会社VIXEXへの出資を検討",
+      "summary": "SBIホールディングスは12月25日、ベトナムのGELEX、FPT、VIXEXと取引所運営に向けた基本合意を締結したと発表しました。SBIグループは関連会社・パートナー企業・FPTと合わせ、VIXEX株式の49%に相当する出資を関係当局の承認を前提として協議します。",
+      "category": "市場・取引所",
+      "sourceName": "SBIホールディングス",
+      "sourceUrl": "https://www.sbigroup.co.jp/news/pdf/2026/1225_d.pdf#page=1",
+      "marketNote": "SBIによるとVIXEXはベトナム財務省の試験制度の第1次審査を通過した5社のうちの1社です。取引所のライセンス取得、出資完了、営業開始を発表したものではなく、49%はSBI単独の出資比率でもありません。",
+      "tickers": [
+        "8473.T"
+      ],
+      "verifiedAt": "2026-12-28T07:06:10+09:00"
+    },
+    {
       "id": "2026-12-23-bitpoint-vctrade-service-integration-completed",
       "date": "2026-12-23",
       "title": "BITPOINTサービス終了、SBI VCトレードに口座・資産の移管完了",
@@ -1245,5 +1259,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-27T07:06:22+09:00"
+  "updatedAt": "2026-12-28T07:06:10+09:00"
 }
