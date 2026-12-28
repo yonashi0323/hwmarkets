@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:06:10+09:00",
+  "updatedAt": "2026-12-29T06:57:36+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
@@ -22,6 +22,26 @@
         {
           "name": "JAMSTEC・試験結果と今後の予定",
           "url": "https://www.jamstec.go.jp/j/about/press_release/20260724/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-jx-inp-demand-and-wafer-ramp",
+      "date": "2026-12-25",
+      "title": "JX金属、2029年度までのInP基板の引き合いが増産可能量を上回ると説明",
+      "summary": "JX金属の諏訪邉武史氏は、12月25日公開の電子デバイス産業新聞のインタビューで、2029年度までのInP基板の引き合いが一連の設備投資で増産できる量を上回ると説明しました。出荷は現在3インチ品が中心で、まず同サイズの供給を増やし、その後に4インチの量産を本格化させる考えです。",
+      "category": "半導体・インフラ",
+      "sourceName": "電子デバイス産業新聞・JX金属幹部インタビュー",
+      "sourceUrl": "https://sangyo-times.jp/article.aspx?ID=15301",
+      "marketNote": "12月15日の1,200億円の設備投資決定に続き、需要と増産の優先順位を示した発言です。引き合いは確定受注ではなく、同社は重複発注のリスクも点検しています。6インチ品は需要を見極める段階です。",
+      "tickers": [
+        "5016.T"
+      ],
+      "verifiedAt": "2026-12-29T06:57:36+09:00",
+      "relatedSources": [
+        {
+          "name": "JX金属・12月15日適時開示",
+          "url": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261215597017/140120261215597017.pdf#page=1"
         }
       ]
     },
@@ -93,6 +113,21 @@
         "6702.T"
       ],
       "verifiedAt": "2026-12-28T07:06:10+09:00"
+    },
+    {
+      "id": "2026-12-24-fujitsu-google-air-gapped-cloud-resale",
+      "date": "2026-12-24",
+      "title": "富士通、Googleの閉域クラウド再販契約　国産CPU「MONAKA」の適合性も評価へ",
+      "summary": "富士通は12月24日、インターネットから分離した環境でクラウドやAIを使えるGoogle Distributed Cloudの再販契約をGoogle Cloudと締結したと発表しました。両社は富士通の次世代CPU「MONAKA」と同CPU搭載サーバー、x86サーバー「PRIMERGY」の適合性を評価することにも合意しました。",
+      "category": "提携・契約",
+      "sourceName": "富士通",
+      "sourceUrl": "https://global.fujitsu/ja-jp/pr/news/2026/12/24-01",
+      "marketNote": "再販契約は締結済みですが、富士通製機器の採用や顧客への導入実績が発表されたわけではありません。富士通は2027年秋をめどに評価とパートナー認定を終え、同年内に国内での運用・保守を含む提供体制を整える目標です。",
+      "tickers": [
+        "6702.T",
+        "GOOGL"
+      ],
+      "verifiedAt": "2026-12-29T06:57:36+09:00"
     },
     {
       "id": "2026-12-23-yuanjie-third-high-power-laser-chip-order",
