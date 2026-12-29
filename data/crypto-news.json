@@ -179,6 +179,24 @@
       "verifiedAt": "2026-12-23T07:05:10+09:00"
     },
     {
+      "id": "2026-12-21-hazel-network-tokenized-bank-deposit-onboarding",
+      "date": "2026-12-21",
+      "title": "米Vantage BankとCustodia、トークン化預金網Hazelへの銀行参加受付を開始",
+      "summary": "Vantage BankとCustodiaは12月21日、米国内の銀行がトークン化された米ドル預金を相互送金できるHazel Networkの参加受付を開始したと発表しました。両行によると、10月にVantage BankとRio Bankが融資参加取引の元利金を決済し、11月には複数の試験参加銀行間で実際の預金トークンの移転が行われました。",
+      "category": "市場・取引所",
+      "sourceName": "Vantage Bank・Custodia共同発表",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/hazel-network-is-now-open-pilot-banks-proved-it-now-any-domestic-bank-can-use-tokenized-deposits-302972373.html",
+      "marketNote": "既存の銀行システムを置き換えずに新たな銀行間決済手段を追加する仕組みです。参加には審査があり、ステーブルコイン対応や顧客向けウォレットは今後の計画です。参加行の拡大、取引量やコスト削減効果はまだ確認されていません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-30T07:00:07+09:00",
+      "relatedSources": [
+        {
+          "name": "Custodia・融資参加取引での決済事例",
+          "url": "https://custodiabank.com/press/participate-hazel-complete-worlds-first-loan-participation-or-syndication-payment-using-tokenized-deposits/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-circle-native-usdc-canton",
       "date": "2026-12-18",
       "title": "CantonでCircle発行のネイティブUSDCが利用可能に",
@@ -1259,5 +1277,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-28T07:06:10+09:00"
+  "updatedAt": "2026-12-30T07:00:07+09:00"
 }
