@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T06:57:36+09:00",
+  "updatedAt": "2026-12-30T07:00:07+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
@@ -42,6 +42,24 @@
         {
           "name": "JX金属・12月15日適時開示",
           "url": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261215597017/140120261215597017.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-mic-apn-distributed-data-center-budget",
+      "date": "2026-12-25",
+      "title": "総務省の2027年度予算案、オール光ネットワーク関連に436.2億円",
+      "summary": "総務省が12月25日に公表した2027年度当初予算案では、オール光ネットワーク（APN）の研究開発・実用化支援に436.2億円を計上しました。実際の通信網に近い環境で技術を検証する基盤の整備に180.2億円を含みます。電力と通信を連携させる分散データセンター、5G・光ファイバ等の整備には別途162億円を盛り込んでいます。",
+      "category": "規制・政策",
+      "sourceName": "総務省・令和9年度当初予算（案）参考資料",
+      "sourceUrl": "https://www.soumu.go.jp/main_content/001109329.pdf#page=5",
+      "marketNote": "分散データセンター関連では、実環境での検証に50億円、地方分散の支援に35.2億円を計上しています。いずれも政府予算案であり、予算成立や個別企業の受注、施設の稼働を示すものではありません。",
+      "tickers": [],
+      "verifiedAt": "2026-12-30T07:00:07+09:00",
+      "relatedSources": [
+        {
+          "name": "財務省・総務省予算のポイント",
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/10.pdf#page=3"
         }
       ]
     },
@@ -142,6 +160,27 @@
         "688498.SS"
       ],
       "verifiedAt": "2026-12-26T06:58:11+09:00"
+    },
+    {
+      "id": "2026-12-23-digi-power-x-modal-rubin-gpu-rental",
+      "date": "2026-12-23",
+      "title": "Digi Power X子会社、Modal LabsとRubin GPU 576基の5年契約　総額約1.72億ドル",
+      "summary": "Digi Power Xが12月23日に米SECへ提出した書類によると、子会社NeoCloudzは17日、AI計算サービス企業Modal LabsとNVIDIA Rubin GPU 576基を専用で貸し出す契約を締結しました。期間は機器検収から60カ月で、条件を満たした場合の総契約額は約1億7,160万ドル。利用の有無によらず月額料金を支払う契約で、前払金約4,290万ドルは2回に分け、月額料金に充当されます。",
+      "category": "提携・契約",
+      "sourceName": "Digi Power X・SEC Form 8-K",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea0316074-8k_digi.htm",
+      "marketNote": "顧客名と契約条件が確認できる計算資源の需要例です。2027年6月15日のサービス開始は検収・支払いなどが条件で、未検収や障害時の減額・解約条項もあります。前払金の受領、GPUの稼働や最終顧客の利用実績、売上計上は未確認です。",
+      "tickers": [
+        "DGXX",
+        "NVDA"
+      ],
+      "verifiedAt": "2026-12-30T07:00:07+09:00",
+      "relatedSources": [
+        {
+          "name": "SEC・GPUレンタル契約書",
+          "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea031607401ex10-1.htm"
+        }
+      ]
     },
     {
       "id": "2026-12-22-marvell-lumentum-definitive-merger-proxy",
