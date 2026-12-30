@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T07:00:07+09:00",
+  "updatedAt": "2026-12-30T12:41:16+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
@@ -164,21 +164,31 @@
     {
       "id": "2026-12-23-digi-power-x-modal-rubin-gpu-rental",
       "date": "2026-12-23",
-      "title": "Digi Power X子会社、Modal LabsとRubin GPU 576基の5年契約　総額約1.72億ドル",
-      "summary": "Digi Power Xが12月23日に米SECへ提出した書類によると、子会社NeoCloudzは17日、AI計算サービス企業Modal LabsとNVIDIA Rubin GPU 576基を専用で貸し出す契約を締結しました。期間は機器検収から60カ月で、条件を満たした場合の総契約額は約1億7,160万ドル。利用の有無によらず月額料金を支払う契約で、前払金約4,290万ドルは2回に分け、月額料金に充当されます。",
+      "title": "Digi Power X子会社、Modal LabsとRubin GPU 576基の5年契約　初回前払金2,140万ドル受領",
+      "summary": "Digi Power Xが12月23日に米SECへ提出した書類によると、子会社NeoCloudzは17日、AI計算サービス企業Modal LabsとNVIDIA Rubin GPU 576基を専用で貸し出す5年契約を締結しました。条件付きの総契約額は約1億7,160万ドルで、利用の有無によらず月額料金が発生します。Digi Power Xは29日、同契約の初回前払金2,140万ドルを23日に受領したと発表しました。",
       "category": "提携・契約",
       "sourceName": "Digi Power X・SEC Form 8-K",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea0316074-8k_digi.htm",
-      "marketNote": "顧客名と契約条件が確認できる計算資源の需要例です。2027年6月15日のサービス開始は検収・支払いなどが条件で、未検収や障害時の減額・解約条項もあります。前払金の受領、GPUの稼働や最終顧客の利用実績、売上計上は未確認です。",
+      "marketNote": "前払金の総額は約4,290万ドルで、2回目は契約上の条件付きです。月額料金に充当されるため、契約額への上乗せではありません。2027年6月15日のサービス開始は検収・支払いなどが条件で、未検収等に伴う減額・解約条項もあります。GPUの稼働、最終顧客の利用実績や売上計上は未確認です。",
       "tickers": [
         "DGXX",
         "NVDA"
       ],
-      "verifiedAt": "2026-12-30T07:00:07+09:00",
+      "verifiedAt": "2026-12-30T12:41:16+09:00",
       "relatedSources": [
         {
           "name": "SEC・GPUレンタル契約書",
           "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea031607401ex10-1.htm"
+        },
+        {
+          "name": "Digi Power X・12月29日初回前払金受領発表",
+          "url": "https://www.digipowerx.com/press-releases/digi-power-x-receives-214-million-customer-deposit-for-1716-million-16-mw-ai-compute-contract-nsyu5yj3m9idfdyytjha6tud"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-30T12:41:16+09:00",
+          "note": "12月29日の会社発表を確認し、12月23日に初回前払金2,140万ドルが受領済みであることを追記。前払金の受領と売上計上・サービス開始を区別。"
         }
       ]
     },
