@@ -3,6 +3,25 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-29-21shares-three-us-crypto-etf-liquidations",
+      "date": "2026-12-29",
+      "title": "21Shares、米国のETH・SOLステーキングETFとDOGE ETFを清算へ",
+      "summary": "暗号資産運用会社21Sharesは12月29日、米国上場のEthereum Staking ETF（TETH）、Solana Staking ETF（TSOL）、Dogecoin ETF（TDOG）の運用を終了し清算する予定だと発表しました。通常取引は2027年1月28日の取引終了時に停止する見通しで、清算日は2月4日を予定しています。",
+      "category": "市場・取引所",
+      "sourceName": "21Shares・SEC提出資料",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea031672601ex99-1.htm",
+      "marketNote": "商品構成の定期見直しによる判断と説明しています。清算に向けて現金等への資産移行が予定され、最終取引日後も保有する投資家には清算日時点の純資産価額に基づく現金が分配される見込みです。特定3商品の終了であり、他社ETFやETH、SOL、DOGE自体の取引終了を示すものではありません。",
+      "tickers": [
+        "ETH",
+        "SOL",
+        "DOGE",
+        "TETH",
+        "TSOL",
+        "TDOG"
+      ],
+      "verifiedAt": "2026-12-31T07:02:27+09:00"
+    },
+    {
       "id": "2026-12-25-jpysc-public-chain-withdrawals-january",
       "date": "2026-12-25",
       "title": "SBI、円建てステーブルコインJPYSCの外部送金を1月6日開始へ",
@@ -1277,5 +1296,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-30T07:00:07+09:00"
+  "updatedAt": "2026-12-31T07:02:27+09:00"
 }
