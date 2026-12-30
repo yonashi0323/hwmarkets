@@ -1,8 +1,48 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:41:16+09:00",
+  "updatedAt": "2026-12-31T07:02:27+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-30-nrg-texas-hyperscaler-ppa",
+      "date": "2026-12-30",
+      "title": "NRG、米AIデータセンター約1GW向けの15年電力契約　発電所に32億ドル投資計画",
+      "summary": "米電力会社NRG Energyは12月30日、信用力のある大手クラウド・AI事業者と約1GWの新規データセンター負荷に対応する長期電力購入契約（PPA）を締結したと発表しました。テキサス州ドニー近郊に合計1.2GWの天然ガス発電所を整備する計画で、投資額は約32億ドル。商業運転開始から15年間の契約を想定し、余剰200MWは州内の電力網向けに利用可能としています。",
+      "category": "提携・契約",
+      "sourceName": "NRG Energy・SEC提出資料",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+      "marketNote": "8月に主要な商業条件で合意していた計画が契約締結に進んだものです。初号機は2029年後半、契約容量全体は2030年初めを目標としますが、許認可や建設などの条件があります。顧客名は非公表で、別地点の追加2.4GWは協議段階です。",
+      "tickers": [
+        "NRG"
+      ],
+      "verifiedAt": "2026-12-31T07:02:27+09:00",
+      "relatedSources": [
+        {
+          "name": "NRG・2026年第2四半期決算資料",
+          "url": "https://investors.nrg.com/static-files/166760ef-79e6-4985-b776-09660ed84ae9#page=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-gigavis-japan-substrate-inspection-equipment-order",
+      "date": "2026-12-28",
+      "title": "韓国GigaVis、日本の半導体基板メーカーから検査・修理装置など8.3億円受注",
+      "summary": "韓国の基板検査装置メーカーGigaVisは12月28日、日本の半導体基板メーカー向けに検査・修理装置などの供給契約を締結したと開示しました。契約額は8億3,150万円（開示換算額約68.6億ウォン）で、直近売上高の13.07%に相当します。納期は最も遅い発注分で2027年11月30日としています。",
+      "category": "半導体・インフラ",
+      "sourceName": "GigaVis・韓国金融監督院DART提出書類",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900416",
+      "marketNote": "同じ取引先と過去3年以内に同種契約の履行実績があります。今回の契約は契約金30%、中間金60%、残金10%の条件ですが、入金・売上計上は未確認です。顧客名は非公表で、特定の国内企業やAI向け製品との関係も明らかになっていません。",
+      "tickers": [
+        "420770.KQ"
+      ],
+      "verifiedAt": "2026-12-31T07:02:27+09:00",
+      "relatedSources": [
+        {
+          "name": "DART・契約開示原文",
+          "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261228900416&dcmNo=11723828&eleId=0&offset=0&length=0&dtd=HTML"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-minamitorishima-rare-earth-budget-plan",
       "date": "2026-12-25",
