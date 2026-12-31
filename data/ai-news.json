@@ -1,8 +1,50 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T07:02:27+09:00",
+  "updatedAt": "2027-01-01T07:03:05+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
+    {
+      "id": "2026-12-31-trendforce-optical-transceiver-component-shortages",
+      "date": "2026-12-31",
+      "title": "1.6T光モジュール、InP・DSP・基板が供給制約に　中国の一部スポット見積もり上昇",
+      "summary": "調査会社TrendForceは12月31日、AI向け高速光モジュールの原材料・部品調達が逼迫していると報告しました。InP（リン化インジウム）基板・レーザー、信号処理半導体（DSP）、微細配線のプリント基板（mSAP PCB）で供給が追いつかず、中国の一部の短納期スポット見積もりでは1.6T製品が25～30%上昇したとの情報を紹介。2026年10～12月期の3インチInP基板価格は1枚1,600ドル、前年同期の約3.56倍と推計しています。",
+      "category": "半導体・インフラ",
+      "sourceName": "TrendForce・光通信産業調査",
+      "sourceUrl": "https://www.trendforce.com/presscenter/news/20261231-13382.html",
+      "marketNote": "大手クラウド向けの長期契約価格全般が上がったわけではありません。古河電工は千葉の光半導体工場で火災後、12月7日時点で製造停止と発表。高出力レーザー供給への影響は調査会社の見方です。三井金属も11月の決算説明で光トランシーバー向け極薄銅箔の2026年度販売数量を月70万平方メートル超と見込みました（前年度10～15万平方メートル）。これは予想値であり、調査はJX金属・三井金属の個別受注や実売価格を示すものではありません。",
+      "tickers": [
+        "5016.T",
+        "5706.T",
+        "5801.T",
+        "AVGO",
+        "MRVL"
+      ],
+      "verifiedAt": "2027-01-01T07:03:05+09:00",
+      "relatedSources": [
+        {
+          "name": "古河電工・12月7日発表",
+          "url": "https://www.furukawaelectric.com/news/2026/20261207.html"
+        },
+        {
+          "name": "三井金属・2026年度第2四半期決算説明会質疑応答",
+          "url": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3D&mid=1060&tabid=144#page=14"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-xcel-hyperscaler-20-year-power-agreement",
+      "date": "2026-12-31",
+      "title": "米Xcel Energy、大規模データセンター向け20年電力供給契約　80億ドルの追加投資を見込む",
+      "summary": "米電力会社Xcel Energyは12月31日のSEC提出書類で、大手クラウド事業者とのデータセンター向け20年間の電力供給契約を12月中に締結したと明らかにしました。新規電源約4.4GWを想定し、うち3GWを自社保有、1.4GWを電力購入契約で調達する計画です。関連する追加設備投資は約80億ドルを見込みます。",
+      "category": "提携・契約",
+      "sourceName": "Xcel Energy・SEC提出書類（Form 8-K）",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+      "marketNote": "契約期間を通じて新規需要への供給に伴う増分費用を顧客が負担する取り決めで、信用保全措置も設けます。電力供給契約と関連電源の規制承認申請は2027年の予定。4.4GWは新設電源の計画規模で、稼働中のデータセンターの消費電力ではなく、顧客名や稼働時期も開示されていません。",
+      "tickers": [
+        "XEL"
+      ],
+      "verifiedAt": "2027-01-01T07:03:05+09:00"
+    },
     {
       "id": "2026-12-30-nrg-texas-hyperscaler-ppa",
       "date": "2026-12-30",
