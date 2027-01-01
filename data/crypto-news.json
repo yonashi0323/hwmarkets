@@ -3,6 +3,35 @@
   "editorialPolicy": "相場に影響する大きな暗号資産ニュースのみ。取引所・発行体・財団の公式発表、SEC・CFTC・金融庁などの規制当局や捜査機関、ETF発行体の提出書類、または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
+      "id": "2026-12-31-bittensor-exploit-recovery-postmortem",
+      "date": "2026-12-31",
+      "title": "Bittensor、不正流出約22.9万TAOの調査結果を公表　ネットワーク再開、補償は継続",
+      "summary": "Bittensorは12月30日の不正流出を受けて緊急更新を実施し、メインネットを再開しました。開発チームの事後報告を伝えたTAO Mediaによると、耐量子鍵への移行機能が依存する外部証明検証ライブラリの既知の脆弱性により、5口座から約22万9,157 TAOが流出。約7万161 TAOを回収した一方、チェーン外へ移動した約15万8,994 TAOは12月31日時点で未回収としています。",
+      "category": "取引所・セキュリティ",
+      "sourceName": "Rao Foundation・緊急ランタイム更新",
+      "sourceUrl": "https://github.com/RaoFoundation/subtensor/pull/3606",
+      "marketNote": "証明ベースの鍵移行機能は停止され、不正に変更された口座の鍵は復旧されました。量子コンピューターによる耐量子署名の解読が確認されたわけではなく、外部ライブラリの修正が未適用だったことが問題です。報告ではCoinbaseへの補償は完了、他の被害者への補償は進行中です。補償と盗難資産の回収は別で、全取引所の入出金正常化も確認されていません。",
+      "tickers": [
+        "TAO",
+        "COIN"
+      ],
+      "verifiedAt": "2027-01-02T07:03:42+09:00",
+      "relatedSources": [
+        {
+          "name": "TAO Media・12月31日の事後報告",
+          "url": "https://www.tao.media/bittensor-details-missed-risc-zero-patch-as-restitution-reaches-108000-tao/"
+        },
+        {
+          "name": "メインネット適用記録（Runtime 607）",
+          "url": "https://bittensor.ai/explorer/runtime/607"
+        },
+        {
+          "name": "Coinbase・障害復旧記録",
+          "url": "https://status.coinbase.com/incidents/s6h7wngjbs7h"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-21shares-three-us-crypto-etf-liquidations",
       "date": "2026-12-29",
       "title": "21Shares、米国のETH・SOLステーキングETFとDOGE ETFを清算へ",
@@ -1296,5 +1325,5 @@
       "verifiedAt": "2026-11-05T09:16:00+09:00"
     }
   ],
-  "updatedAt": "2026-12-31T07:02:27+09:00"
+  "updatedAt": "2027-01-02T07:03:42+09:00"
 }
