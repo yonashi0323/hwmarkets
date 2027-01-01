@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T07:03:05+09:00",
+  "updatedAt": "2027-01-02T07:03:42+09:00",
   "editorialPolicy": "大きなAIニュースのみ。一次情報（企業の公式発表・IR・SEC提出書類・政府/規制当局）または信頼性の高い大手報道（Reuters、Bloomberg、AP、日経、FT、WSJ、CNBC）に限定し、掲載前に出典ページを開いて内容を確認しています。",
   "items": [
     {
@@ -44,6 +44,33 @@
         "XEL"
       ],
       "verifiedAt": "2027-01-01T07:03:05+09:00"
+    },
+    {
+      "id": "2026-12-31-coherent-vital-six-inch-inp-supply",
+      "date": "2026-12-31",
+      "title": "コヒレント、6インチInP基板の6.01億ドル長期契約　光智科技子会社が一部前受金受領",
+      "summary": "中国の光智科技は12月31日、香港の子会社Vital Advanced Materials Internationalが米Coherentと、欧州工場向け6インチInP（リン化インジウム）基板の長期供給契約を締結したと開示しました。2027～29年の契約総額は6億100万ドル、予定前受金は3年間で計1億6,500万ドル。11月の基本合意から正式契約に進み、2027年分の発注と前受金の一部を既に受領したとしています（具体額は非公表）。",
+      "category": "提携・契約",
+      "sourceName": "光智科技・深圳証券取引所開示",
+      "sourceUrl": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-12-31/5339b18a-fbab-4f05-b76a-9b6ded11bd2a.PDF",
+      "marketNote": "最低購入量の約束を含みますが、実際の取引額は発注と中国の輸出許可数量に左右され、納入・売上計上は未確認です。CoherentはAXTとも6インチ基板の開発・供給契約を締結済み。JX金属は3インチ供給拡大を優先し、4インチ量産、6インチ需要の見極めを進める方針で、本件は同社の受注や供給先の切り替えを示すものではありません。",
+      "tickers": [
+        "300489.SZ",
+        "COHR",
+        "AXTI",
+        "5016.T"
+      ],
+      "verifiedAt": "2027-01-02T07:03:42+09:00",
+      "relatedSources": [
+        {
+          "name": "AXT・Coherent契約（SEC提出資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926027677/ex_996841.htm"
+        },
+        {
+          "name": "JX金属・幹部インタビュー（電子デバイス産業新聞）",
+          "url": "https://sangyo-times.jp/article.aspx?ID=15301"
+        }
+      ]
     },
     {
       "id": "2026-12-30-nrg-texas-hyperscaler-ppa",
